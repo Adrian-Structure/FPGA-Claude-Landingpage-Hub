@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Entwurf von Claude. Keine Rechtsberatung. Vor Veröffentlichung von Roberto bzw. einer rechtskundigen Person zu prüfen. Platzhalter [..] ersetzen. Draft, not legal advice. -->
+<!-- Entwurf von Claude. Keine Rechtsberatung. Vor Veröffentlichung von Roberto bzw. einer rechtskundigen Person zu prüfen (Legal Review nötig). Draft, not legal advice. A13 27.11.2026: an Build 4 angeglichen. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -31,9 +31,13 @@ footer{color:var(--soft);font-size:.9rem;margin-top:2rem}
 <p>Provider: Adrian-Structure, Roberto Adrian, Hirschweg 14, 75378 Bad Liebenzell, Deutschland</p></section>
 <section><h2>Frequently asked questions</h2>
 <p><b>The iPhones cannot find each other.</b> All iPhones must be on the same Wi-Fi network. Guest networks often separate devices from each other; use another network. In Settings under Privacy &amp; Security &gt; Local Network, take3D must be switched on. Switch off VPN and use the same app version on all iPhones.</p>
-<p><b>The app asks for permissions.</b> Camera for recording, microphone for the sound of the videos and for distance measurement by sound, Local Network to connect the iPhones, Location "While Using" only for the compass direction, Nearby Interaction for distance measurement with ultra-wideband. You can switch declined permissions back on under Settings &gt; take3D.</p>
+<p><b>The app asks for permissions.</b> Camera for recording and for scanning a group's QR code, microphone for the sound of the videos, Local Network to connect the iPhones of a group and to collect the recordings (not needed for a single iPhone). Only when you choose "Save to Photos": Photos (add only). take3D does not ask for your location. You can switch declined permissions back on under Settings &gt; take3D.</p>
 <p><b>An iPhone is declined when joining.</b> The iPhone cannot do something the group requires, or the app versions differ. Please update the app on all iPhones.</p>
-<p><b>Where are my recordings?</b> On the iPhone that made them, as a data package. Pass it on via "Share" or the Files app, for example to your Mac.</p>
+<p><b>Where are my recordings?</b> After the recording you see the result in the app. With "Save to Photos" you put photos and videos into your Photos app. The complete data package is also in the Files app under On My iPhone › take3D. "Share" passes the whole recording on as one ZIP file, for example via AirDrop to your Mac. In a group recording, the device that created the group collects the recordings of all devices – keep the app open on all devices while it does so.</p>
+<p><b>I only have one iPhone.</b> That is enough to record: tap "Record with this iPhone" and choose photo, video with sound or photo series. Only a group recording from several angles needs at least two devices on the same Wi-Fi network. "Review mode (Demo) – one device" shows the group flow with simulated group members.</p>
+<p><b>How do I get a 3D model?</b> A 3D model needs many images from different directions, for example a photo series around the object or photos from many devices. Tap "Capture a 3D model", walk slowly around the object and take a photo series. In the result, tap "Create 3D model". On supported iPhones with iOS 17 or later, take3D computes the model on the device; at least 3 images are required, 20 or more work well. With only a few images no usable model is created. If your iPhone cannot compute the model, the app says so; you can then share the recording and process it on a Mac.</p>
+<p><b>What is "Measure the room"?</b> On iPhones and iPads with LiDAR, take3D measures the corners and walls of the room before recording. The room measurements are then stored as a small file <code>raum.json</code> in the recording (details in the <a href="datenschutz_en.html">privacy policy</a>). Without LiDAR you record just the same, without measuring.</p>
+<p><b>Is there a Mac version of take3D?</b> A Mac version of take3D is currently not available on the App Store. Pass your recordings on to the Mac as a ZIP file using "Share".</p>
 <p><b>Is my data uploaded?</b> No. See the <a href="datenschutz_en.html">privacy policy</a>.</p></section>
 <footer>Last updated: 27.11.2026 · <a href='/impressum.html'>Legal notice</a> · <a href='datenschutz_en.html'>Privacy</a> · <a href='support.html'>Deutsch</a></footer>
 </main>
