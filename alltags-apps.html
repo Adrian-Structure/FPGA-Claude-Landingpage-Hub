@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alltags-Apps — Adrian-Structure</title>
+<meta name="description" content="Alltags-Apps von Adrian-Structure — praktische Tools jenseits von FPGA und Web.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{background:#05070D;color:#E8ECF2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+display:flex;flex-direction:column;min-height:100%}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+background:#05070D url("./app-assets/images/infinity-pattern.svg") center top/1920px 1080px repeat;opacity:.5}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+background:radial-gradient(90% 75% at 50% 45%, rgba(5,7,13,.82) 0%, rgba(5,7,13,.35) 55%, rgba(5,7,13,0) 100%)}
+.kopf{padding:24px 24px 28px;text-align:center;max-width:640px;margin:0 auto}
+.kopf .eyebrow{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11px;letter-spacing:.14em;
+text-transform:uppercase;color:#5EEAD4;display:block;margin-bottom:12px}
+.kopf h1{font-size:30px;font-weight:700;color:#F5F8FC;margin-bottom:12px}
+.kopf p{font-size:15px;color:#B8C4D4;line-height:1.6}
+main{flex:1;display:flex;justify-content:center;padding:0 24px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;max-width:600px;width:100%;align-content:start}
+.card{display:block;text-decoration:none;color:inherit;background:#0E1622;border:1px solid rgba(94,234,212,.18);
+border-radius:14px;padding:32px 26px}
+a.card{transition:transform .18s ease,border-color .18s ease}
+a.card:hover{transform:translateY(-4px);border-color:rgba(94,234,212,.5)}
+.card img{width:80%;aspect-ratio:1/1;object-fit:cover;display:block;margin:0 auto 20px}
+.card .eyebrow{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11px;letter-spacing:.14em;
+text-transform:uppercase;color:#5EEAD4;display:block;margin-bottom:12px}
+.card h2{font-size:19px;margin-bottom:10px;color:#F5F8FC}
+.card p{font-size:14px;color:#B8C4D4;line-height:1.6}
+.card p.status{margin-top:12px;color:#E8ECF2}
+.card.folgt{border-style:dashed;display:flex;flex-direction:column;justify-content:center;text-align:center;min-height:200px}
+footer{text-align:center;padding:24px;font-size:13px;color:#7d8694}
+footer a{color:#7d8694;text-decoration:underline}
+</style>
+<style id="as-heimweg">
+  .as-heim{position:sticky;top:0;z-index:999;display:flex;gap:12px;align-items:center;
+    padding:6px 14px;margin:0 0 8px;background:rgba(13,17,23,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(255,255,255,.08)}
+  .as-heim .heimknopf{display:flex;align-items:center;gap:9px;text-decoration:none;color:#9aa4b2;
+    font:14px/1 Arial,Helvetica,sans-serif;border:1px solid #30363d;border-radius:44px;
+    padding:4px 16px 4px 5px;transition:color .15s,border-color .15s,background .15s}
+  .as-heim .heimknopf:hover,.as-heim .heimknopf:focus-visible{color:#f0f0f0;border-color:#6e7681;background:#21262d}
+  .as-heim canvas.as-wuerfel{display:block;width:76px;height:76px}
+  @media (prefers-reduced-motion: reduce){.as-heim canvas.as-wuerfel{display:none}
+    .as-heim .heimknopf{padding:8px 16px}}
+  @media (max-width:420px){.as-heim canvas.as-wuerfel{width:56px;height:56px}
+    .as-heim .heimknopf{font-size:13px}}
+</style>
+</head>
+<body>
+<nav class="as-heim" aria-label="Bereichsnavigation">
+  <a class="heimknopf" href="index.html" aria-label="Zur Startseite von Adrian-Structure">
+    <canvas class="as-wuerfel" width="380" height="380" aria-hidden="true"></canvas>
+    <span>Adrian-Structure</span>
+  </a>
+</nav>
+<div class="kopf">
+  <span class="eyebrow">Apps</span>
+  <h1>Alltags-Apps</h1>
+  <p>Nützliche Apps für den Alltagsgebrauch — praktische Tools jenseits von FPGA und Web.</p>
+</div>
+<main>
+<div class="grid">
+<a class="card" href="./smart-trash/index.html">
+<img src="./app-assets/images/alltags-apps-smart-trash.png" alt="SMART TRASH App-Icon">
+<span class="eyebrow">Mac</span>
+<h2>SMART TRASH</h2>
+<p>Räumt deinen Mac auf: findet, was weg kann, schützt, was du behalten willst, und löscht erst nach deiner Bestätigung.</p>
+<p class="status"><b>Status:</b> In Vorbereitung für den Mac App Store, noch nicht erhältlich.</p>
+</a>
+<div class="card folgt">
+<span class="eyebrow">Demnächst</span>
+<h2>Weitere Apps folgen</h2>
+<p>Hier entstehen die nächsten Alltags-Apps.</p>
+</div>
+</div>
+</main>
+<footer>
+© 2026 Adrian-Structure · <a href="./impressum.html">Impressum</a> · <a href="./datenschutz.html">Datenschutz</a> &middot; <a href="./ki-kennzeichnung.html">KI-Kennzeichnung</a>
+</footer>
+<script src="./app-assets/wuerfel.js" defer></script>
+</body>
+</html>
