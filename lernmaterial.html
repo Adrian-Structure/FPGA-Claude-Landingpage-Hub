@@ -1,5 +1,77 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Lernmaterial — Adrian-Structure</title>
-<style>*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%}body{background:#05070D;color:#E8ECF2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;display:flex;flex-direction:column;min-height:100%}main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 24px;text-align:center}.box{max-width:640px}h1{font-size:24px;margin-bottom:18px;color:#F5F8FC}p{font-size:15px;color:#B8C4D4;line-height:1.7;margin-bottom:14px}a{color:#5EEAD4;text-decoration:none}a:hover{text-decoration:underline}.eyebrow{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5EEAD4;display:block;margin-bottom:12px}</style></head>
-<body><main><div class="box"><span class="eyebrow">Lernen</span><h1>Lernmaterial</h1>
-<p>Lektionen und Erklärungen zur Adrian-Structure — Mathematik verständlich gemacht, vom Zahlenstrahl über das 24-Zell bis zur stehenden Welle. Dazu die Skripte, mit denen sich die Rechnungen der Paper selbst nachvollziehen lassen.</p>
-<p>Dieser Bereich wird gerade aufgebaut.</p><p><a href="./index.html">← zurück zur Übersicht</a></p></div></main></body></html>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernmaterial · Lessons — Adrian-Structure</title>
+<meta name="description" content="Interaktive Lektionen der Adrian-Structure: Mathematik zum Anfassen. Mathe muss Spaß machen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f6fb,#080d18);--panel:light-dark(#ffffff,#101829);--line:light-dark(#d5dcea,#22304c);
+ --ink:light-dark(#121a2b,#e2e8f4);--dim:light-dark(#4b5873,#8fa0bf);
+ --gold:light-dark(#a8780f,#e4b23f);--cyan:light-dark(#0f7f86,#5fd0d6)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cyan)}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+header{background:#080d18;color:#e2e8f4;padding:34px 0 30px;border-bottom:3px solid #e4b23f}
+.eyebrow{font-size:14px;color:#e4b23f;margin:0 0 8px}
+h1{font-family:Spectral,Georgia,serif;font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.06;margin:0 0 10px}
+header p{margin:6px 0;color:#b9c6de;max-width:62ch}
+.motto{margin:16px 0 0;font-family:Spectral,Georgia,serif;font-size:20px;color:#e4b23f}
+main{padding:32px 0 8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:18px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.card .tag{font-size:12.5px;color:var(--gold);letter-spacing:.04em}
+.card h2{font-family:Spectral,Georgia,serif;font-weight:600;font-size:23px;margin:6px 0 4px;color:var(--ink)}
+.card .en{font-size:14px;color:var(--dim);font-style:italic;margin-bottom:10px}
+.card p{margin:0;color:var(--dim);font-size:14.5px}
+.card .go{margin-top:12px;font-size:13.5px;color:var(--cyan)}
+.back{display:inline-block;margin:22px 0 0;font-size:14px}
+footer{padding:26px 0 44px;color:var(--dim);font-size:13.5px;border-top:1px solid var(--line);margin-top:30px}
+footer a{color:var(--cyan)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Adrian-Structure · Lernmaterial</p>
+    <h1>Lernmaterial <span style="color:var(--dim);font-size:.6em">· Lessons</span></h1>
+    <p>Mathematik zum Anfassen. Keine PDFs zum Lesen, sondern Objekte zum Bewegen — zieh an einem Regler und sieh der Mathematik beim Arbeiten zu.</p>
+    <p class="motto">Mathe muss Spaß machen.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="gal">
+
+    <a class="card" href="https://adrian-structure.github.io/lesson-die-haelfte-sehen/">
+      <span class="tag">Lehrstück zu Paper 16</span>
+      <h2>Die Hälfte sehen</h2>
+      <div class="en">Seeing the Half</div>
+      <p>Der D₅-Wurzelgraph zerfällt unter dem Charakter-Twist in zwei gleiche Hälften — der Spektralradius fällt von 12 auf 6. Interaktiv, zweisprachig, mit gesprochener Führung. Und am Ende: die neun Grad, die zum rechten Winkel fehlen.</p>
+      <div class="go">Lesson öffnen →</div>
+    </a>
+
+    <a class="card" href="https://zenodo.org/records/25133397">
+      <span class="tag">Lehrstück zu Paper 15</span>
+      <h2>Der D₅-Viewer &amp; drei Lampen</h2>
+      <div class="en">Interactive Viewer for the Dₙ Family and Three Lamps R, I, J</div>
+      <p>Ein invariantes Objekt, drei Beobachter, drei Schatten. Der interaktive 4D/5D-Viewer der Dₙ-Familie mit den Lampen Real, i und j — das geometrische Modell hinter „The Object Behind the Shadows“.</p>
+      <div class="go">Auf Zenodo öffnen →</div>
+    </a>
+
+  </div>
+  <a class="back" href="./index.html">← zurück zur Übersicht</a>
+</main>
+
+<footer class="wrap">
+  Lizenz CC BY 4.0 · <a href="https://zenodo.org/communities/adrian-structure-millennium">Zenodo-Community</a> · <a href="https://www.adrian-structure.com/">adrian-structure.com</a>
+</footer>
+
+</body>
+</html>
