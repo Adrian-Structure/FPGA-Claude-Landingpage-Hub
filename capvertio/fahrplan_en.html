@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap: from the test version to physics | CAPVERTIO</title>
+<meta name="description" content="Five steps from the test version to physics. Each says what is new and when it counts as finished. We are also looking for planners and a partner.">
+<link rel="canonical" href="https://www.adrian-structure.com/capvertio/fahrplan_en.html">
+<link rel="alternate" hreflang="de" href="https://www.adrian-structure.com/capvertio/fahrplan.html">
+<link rel="alternate" hreflang="en" href="https://www.adrian-structure.com/capvertio/fahrplan_en.html">
+<link rel="alternate" hreflang="x-default" href="https://www.adrian-structure.com/capvertio/fahrplan_en.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Roadmap: from the test version to physics | CAPVERTIO"><meta property="og:description" content="Five steps from the test version to physics. Each says what is new and when it counts as finished. We are also looking for planners and a partner.">
+<meta property="og:url" content="https://www.adrian-structure.com/capvertio/fahrplan_en.html"><meta property="og:image" content="https://www.adrian-structure.com/capvertio/bilder/teilen.jpg">
+<meta name="theme-color" content="#080d12">
+<link rel="icon" href="bilder/zeichen.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="springen" href="#inhalt">Skip to content</a>
+<header class="kopf"><div class="wrap"><a class="marke" href="index_en.html">CAPVERTIO</a><details id="menue" open><summary>Menu</summary><nav aria-label="CAPVERTIO"><ul><li><a href="index_en.html">Start</a></li><li><a href="ablauf_en.html">Process</a></li><li><a href="pruefungen_en.html">Checks</a></li><li><a href="bibliothek_en.html">Library</a></li><li><a href="arbeitsplatz_en.html">Workplace</a></li><li><a href="aufnahme_en.html">Recording</a></li><li><a href="rezepte_en.html">Recipes</a></li><li><a href="oem_en.html">For OEMs</a></li><li><a href="grenzen_en.html">Limits</a></li><li><a href="fahrplan_en.html" aria-current=page>Roadmap</a></li></ul></nav></details><a class="sprache" href="fahrplan.html" hreflang="de" lang="de">Deutsch</a></div></header>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
+<main id="inhalt">
+<div class="auf"><img src="bilder/fahrplan.webp" width="1600" height="900" alt="Long row of bare car bodies in a hall, light falls through high windows" fetchpriority="high"><div class="wrap"><h1>Finished means it has passed its test</h1><p class="vor">The roadmap gives no dates. For each version it says what it must be able to do before we call it finished.</p></div><p class="ki">Image: AI-generated with Adobe Firefly</p></div>
+<style>
+.stand{display:inline-flex;align-items:center;gap:7px;font-size:.88rem;font-weight:600;color:var(--tinte)}
+.weg{list-style:none;margin:48px 0 0;padding:0}
+.weg>li{position:relative;padding:0 0 64px 52px}
+.weg>li::before{content:"";position:absolute;left:10px;top:12px;bottom:-12px;border-left:2px dashed var(--linie-stark)}
+.weg>li.da::before{border-left:2px solid var(--akzent)}
+.weg>li:last-child{padding-bottom:0}.weg>li:last-child::before{display:none}
+.weg>li::after{content:"";position:absolute;left:0;top:6px;width:22px;height:22px;border:2px solid var(--akzent);background:var(--grund)}
+.weg>li.da::after{background:var(--akzent)}
+.weg>li.bau::after{background:linear-gradient(0deg,var(--akzent) 50%,var(--grund) 50%)}
+.weg>li.plan::after{border-color:var(--linie-stark)}
+.weg .teil{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:14px clamp(24px,4vw,60px)}
+.weg h3{font-size:clamp(1.3rem,1.1rem + .8vw,1.75rem);line-height:1.2;margin-bottom:8px}
+.weg h3 .zahl{font-weight:400;color:var(--akzent);margin-right:.35em}
+.weg h4{margin:0 0 6px;font:600 .95rem/1.5 var(--text);color:var(--tinte-2)}
+.weg .probe{border-left:1px solid var(--linie-stark);padding-left:20px}
+@media(max-width:900px){.weg .teil{grid-template-columns:minmax(0,1fr)}.weg>li{padding-left:42px}}
+</style>
+<section class="abschnitt"><div class="wrap">
+<h2>Five steps, each with its own test</h2>
+<div class="prosa"><p>If a feature does not pass its test, it moves to the next version. The others do not wait for it.</p></div>
+<ol class="weg">
+<li class="da"><div class="teil"><div><h3><span class="zahl">1.0</span>Test version</h3><span class="stand">In the test version</span></div>
+<div><h4>What it can do</h4><p>The whole way from human to verdict: open a motion, transfer it to the Unitree G1, calculate six checks, save the report. 14 work steps are included.</p></div>
+<div class="probe"><h4>Finished when</h4><p>testers can download the app via TestFlight. It has been available there since 2 January 2027.</p></div></div></li>
+<li class="bau"><div class="teil"><div><h3><span class="zahl">1.0</span>Release version</h3><span class="stand">Being built</span></div>
+<div><h4>What is added</h4><p>Errors are fixed, texts and output files are clearer. With recipes, a chatbot should also be able to load, change and check a work step. The numbers are always calculated by the program.</p><p>The price has not been set yet. Our target is <span class="zahl">€2,000</span> as a one-time payment.</p></div>
+<div class="probe"><h4>Finished when</h4><p>no crash and no wrong verdict is known any more, all tests pass, and an outside chatbot checks a station with the same numbers as the calculation core.</p></div></div></li>
+<li class="plan"><div class="teil"><div><h3><span class="zahl">1.1</span>Workplace</h3><span class="stand">Planned</span></div>
+<div><h4>What is added</h4><p>A hall layout in 3D and motion data from research laboratories. The app should also report when a motion changes only because of the camera’s viewing angle.</p></div>
+<div class="probe"><h4>Finished when</h4><p>a planner recreates their station and gets a verdict for every step.</p></div></div></li>
+<li class="plan"><div class="teil"><div><h3><span class="zahl">1.2</span>Your own recording</h3><span class="stand">Planned</span></div>
+<div><h4>What is added</h4><p>The app should analyse recordings from several iPhones together. You should also be able to load the model file of your own robot.</p></div>
+<div class="probe"><h4>Finished when</h4><p>one of our own recordings has run all the way through and we have measured its accuracy.</p></div></div></li>
+<li class="plan"><div class="teil"><div><h3><span class="zahl">2.0</span>Physics</h3><span class="stand">Planned</span></div>
+<div><h4>What is added</h4><p>Balance in motion, contact with the floor, grip force, and a verdict for other robots too.</p></div>
+<div class="probe"><h4>Finished when</h4><p>we have compared the calculation with a real robot. We still need a partner for this.</p></div></div></li>
+</ol>
+</div></section>
+<section class="abschnitt tief" id="kontakt"><div class="wrap zwei">
+<div><h2>Bring a work step</h2><p class="ruhig">The roadmap needs people who measure it against real work.</p></div>
+<div>
+<dl class="zeilen">
+<div><dt>You plan work</dt><dd><p>We are looking for work planners who want to calculate a work step of their own. Describe it in two sentences: what does the person do, and what are they holding?</p><a class="knopf" href="mailto:roberto.adrian@adrian-structure.com?subject=CAPVERTIO%3A%20My%20work%20step">Suggest a work step</a></dd></div>
+<div><dt>You have a robot</dt><dd><p>We are looking for a partner with a real humanoid robot. Together we compare what the app calculates with what the device does.</p><a class="knopf zweit" href="mailto:roberto.adrian@adrian-structure.com?subject=CAPVERTIO%3A%20Comparison%20with%20a%20real%20robot">Offer a comparison</a></dd></div>
+</dl>
+<p class="klein ruhig" style="margin-top:22px">The buttons open your email program. Or write directly to <span style="overflow-wrap:anywhere">roberto.adrian@adrian-structure.com</span>. Please do not send videos in which people can be recognised.</p>
+</div>
+</div></section>
+</main>
+<div class="weiter"><div class="wrap"><a href="index_en.html">Start<span>Back to the start</span></a></div></div>
+<footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro is in development. All statements about robots are simulated on a model and are not a clearance for a real robot. CAPVERTIO is not a product of Unitree, Booster Robotics or Xsens. The names only describe robot models and the file format.</p><nav aria-label="Legal"><a href="../">Adrian-Structure (in German)</a><a href="../impressum.html">Legal notice (in German)</a><a href="../datenschutz.html">Privacy (in German)</a><a href="../ki-kennzeichnung.html">AI labelling (in German)</a><a href="quellen_en.html">Sources and licences</a></nav></div></footer>
+</body>
+</html>

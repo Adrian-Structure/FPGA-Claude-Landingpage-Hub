@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process: from motion to verdict | CAPVERTIO</title>
+<meta name="description" content="Four steps from human motion to a verdict on the robot model: capture, convert, transfer, perform. With the evidence level of each step.">
+<link rel="canonical" href="https://www.adrian-structure.com/capvertio/ablauf_en.html">
+<link rel="alternate" hreflang="de" href="https://www.adrian-structure.com/capvertio/ablauf.html">
+<link rel="alternate" hreflang="en" href="https://www.adrian-structure.com/capvertio/ablauf_en.html">
+<link rel="alternate" hreflang="x-default" href="https://www.adrian-structure.com/capvertio/ablauf_en.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Process: from motion to verdict | CAPVERTIO"><meta property="og:description" content="Four steps from human motion to a verdict on the robot model: capture, convert, transfer, perform. With the evidence level of each step.">
+<meta property="og:url" content="https://www.adrian-structure.com/capvertio/ablauf_en.html"><meta property="og:image" content="https://www.adrian-structure.com/capvertio/bilder/teilen.jpg">
+<meta name="theme-color" content="#080d12">
+<link rel="icon" href="bilder/zeichen.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="springen" href="#inhalt">Skip to content</a>
+<header class="kopf"><div class="wrap"><a class="marke" href="index_en.html">CAPVERTIO</a><details id="menue" open><summary>Menu</summary><nav aria-label="CAPVERTIO"><ul><li><a href="index_en.html">Start</a></li><li><a href="ablauf_en.html" aria-current=page>Process</a></li><li><a href="pruefungen_en.html">Checks</a></li><li><a href="bibliothek_en.html">Library</a></li><li><a href="arbeitsplatz_en.html">Workplace</a></li><li><a href="aufnahme_en.html">Recording</a></li><li><a href="rezepte_en.html">Recipes</a></li><li><a href="oem_en.html">For OEMs</a></li><li><a href="grenzen_en.html">Limits</a></li><li><a href="fahrplan_en.html">Roadmap</a></li></ul></nav></details><a class="sprache" href="ablauf.html" hreflang="de" lang="de">Deutsch</a></div></header>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
+<main id="inhalt">
+<div class="auf"><img src="bilder/ablauf.webp" width="1600" height="900" alt="A worker seen from behind, arm raised, driving a screw into a lifted bare car body" fetchpriority="high"><div class="wrap"><h1>From motion to verdict in four steps</h1><p class="vor">A person demonstrates the work step. CAPVERTIO calculates on a model whether a humanoid robot could reproduce it and what would make it fail.</p></div><p class="ki">Image: AI-generated with Adobe Firefly</p></div>
+<style>.stand{border:1px solid var(--linie-stark);color:var(--tinte)}.stand::before{display:none}
+.gang{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(5,auto);column-gap:32px}
+.gang>li{display:grid;grid-row:span 5;grid-template-rows:subgrid;border-top:2px solid var(--akzent);padding-top:18px}
+.gang h3{font-size:1.45rem;line-height:1.2}.gang h3 small{display:block;font:400 1rem/1.5 var(--text);color:var(--tinte-2)}
+.gang div{padding:14px 0;border-bottom:1px solid var(--linie)}
+.gang b{display:block;font-weight:500;font-size:.88rem;color:var(--tinte-2)}
+.gang div:last-child{border:0}.gang .pill{margin:5px 6px 0 0}
+@media(max-width:1000px){.gang{display:block}.gang>li{display:block;margin-bottom:36px}}
+</style>
+<section class="abschnitt"><div class="wrap">
+<h2>All four steps in one view</h2>
+<figure class="ansicht"><img src="bilder/app-start_en.webp" width="1800" height="1145" loading="lazy" alt="Start view of the app: a human on the left, next to it the skeleton, then the robot’s skeleton, and the Unitree G1 on the right. Below them the steps Captio, Conversio, Translatio and Actio."><figcaption>The start view of the test version with the car door example. Human and iPhone are drawn, the motion comes from a motion suit.</figcaption></figure>
+<ol class="gang">
+<li><h3>Captio <small>capture</small></h3><div><b>Input</b>A motion file from a motion suit (BVH from Xsens MVN) or a video with one person.</div><div><b>Output</b>A selection that shows exactly one work step.</div><div><b>In the car door example</b><span class="zahl">12.0 s</span>, 361 frames</div><div><b>Evidence level</b><span class="pill gemessen">Motion suit: measured</span><span class="pill entwurf">Video: draft</span></div></li>
+<li><h3>Conversio <small>convert</small></h3><div><b>Input</b>The chosen selection.</div><div><b>Output</b>A skeleton in 3D. From here on only the motion counts, not the image.</div><div><b>In the car door example</b>15 body points, <span class="zahl">30</span> frames per second</div><div><b>Evidence level</b><span class="pill gemessen">Motion suit: measured</span><span class="pill entwurf">Video: draft</span></div></li>
+<li><h3>Translatio <small>transfer</small></h3><div><b>Input</b>The human skeleton.</div><div><b>Output</b>Angles for all 29 joints of the Unitree G1, matched to its arm length.</div><div><b>In the car door example</b>Hand <span class="zahl">0.1 cm</span>, foot <span class="zahl">0.2 cm</span> off target. 5 cm is allowed.</div><div><b>Evidence level</b><span class="pill simuliert">simulated</span></div></li>
+<li><h3>Actio <small>perform</small></h3><div><b>Input</b>The joint angles and the weight in each hand.</div><div><b>Output</b>Six checks and one verdict. The motion is performed on the model, no real robot moves.</div><div><b>In the car door example</b>Without weight, all 6 checks passed.</div><div><b>Evidence level</b><span class="pill simuliert">simulated</span></div></li>
+</ol>
+</div></section>
+<section class="abschnitt tief"><div class="wrap zwei">
+<h2>The evidence does not get better along the way</h2>
+<div class="prosa"><p>Each step builds on the one before. That is why every result states where it comes from. A measured motion stays measured. The verdict on the robot is always simulated, even if the person wore a motion suit.</p>
+<p>With a single video, the chain starts weaker. In three comparisons, it was on average about 14 cm off compared with a motion suit, the hands about 23 cm. That is enough for a first impression, not for designing a workplace.</p>
+<p><a href="aufnahme_en.html">How to record a motion</a></p></div>
+</div></section>
+<section class="abschnitt"><div class="wrap">
+<div class="zwei um" style="align-items:end;margin-bottom:34px"><h2 style="margin:0">You see which joint gets close to its limit</h2><p class="ruhig">Human and robot move in step. A click on a joint shows its curve. The Booster T1 runs alongside for comparison, but only the Unitree G1 gets a verdict.</p></div>
+<figure class="ansicht"><img src="bilder/app-mensch-roboter_en.webp" width="1800" height="1145" loading="lazy" alt="Human and robot view: the same motion in 3D, below it the area for the load on the joints."><figcaption>The “Human and robot” view of the test version.</figcaption></figure>
+</div></section>
+<section class="abschnitt tief"><div class="wrap">
+<h2>You take three files with you</h2>
+<dl class="zeilen">
+<div><dt>PDF for the meeting</dt><dd>The report shows result, course of the motion and method on three pages. <span class="pill stand">In the test version</span></dd></div>
+<div><dt>CSV for your simulation</dt><dd>The robot’s motion as a table. <span class="pill stand">In the test version</span><br><br>If a step only passes when slower, the file is to contain the slower version in future. <span class="pill stand">Being built</span></dd></div>
+<div><dt>JSON for your programs</dt><dd>The result of the check, readable by other software. <span class="pill stand">In the test version</span></dd></div>
+</dl>
+<p class="ruhig prosa" style="margin-top:28px">Everything is computed on your Mac. The app needs no network and no account. The files are where you save them.</p>
+</div></section>
+</main>
+<div class="weiter"><div class="wrap"><a href="pruefungen_en.html">Checks<span>Next page</span></a></div></div>
+<footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro is in development. All statements about robots are simulated on a model and are not a clearance for a real robot. CAPVERTIO is not a product of Unitree, Booster Robotics or Xsens. The names only describe robot models and the file format.</p><nav aria-label="Legal"><a href="../">Adrian-Structure (in German)</a><a href="../impressum.html">Legal notice (in German)</a><a href="../datenschutz.html">Privacy (in German)</a><a href="../ki-kennzeichnung.html">AI labelling (in German)</a><a href="quellen_en.html">Sources and licences</a></nav></div></footer>
+</body>
+</html>
