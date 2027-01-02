@@ -22,7 +22,7 @@
 <header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue" open><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html" aria-current=page>Rezepte</a></li><li><a href="oem.html">Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details><a class="sprache" href="rezepte_en.html" hreflang="en" lang="en">English</a></div></header>
 <script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
 <main id="inhalt">
-<div class="auf"><img src="bilder/rezepte.webp" width="1600" height="900" alt="Schreibtisch mit zugeklapptem Laptop und Notizbüchern, dahinter eine Fahrzeughalle" fetchpriority="high"><div class="wrap"><h1>Der Chatbot schreibt. Das Programm misst.</h1><p class="vor">Ein Rezept ist eine kurze Liste benannter Schritte. Sie ersetzt die Klicks. Die Zahlen kommen immer aus dem Rechenkern, nie vom Chatbot. Dieser Teil ist im Bau.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
+<div class="auf"><img src="bilder/rezepte.webp" width="1600" height="900" alt="Schreibtisch mit zugeklapptem Laptop und Notizbüchern, dahinter eine Fahrzeughalle" fetchpriority="high"><div class="wrap"><h1>Der Chatbot schreibt. Das Programm misst.</h1><p class="vor">Ein Rezept ist eine kurze Liste benannter Schritte. Sie ersetzt die Klicks. Die Zahlen kommen immer aus dem Rechenkern, nie vom Chatbot. Dieser Teil ist gebaut und getestet, aber noch nicht veröffentlicht.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
 <style>
 .lauf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--linie-stark);border-radius:4px;margin-top:34px;background:var(--tief)}
 .lauf>div{padding:20px;min-width:0}.lauf>div+div{border-left:1px solid var(--linie)}.lauf h3{margin-bottom:12px}.lauf pre{border:0;padding:0;background:none;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13.5px}
@@ -53,7 +53,7 @@
      "where": {"joint": "waist_pitch_joint",
                "t_s": 8.4}, <span class="aus">…</span>}, <span class="aus">…</span>]}],
  "state": {"names": ["tuer", "tuer_g1"]}}</pre></div></div>
-<p class="lesen">In Worten: ausführbar, alle sechs Prüfungen bestanden. Am knappsten ist der Rumpf: Beim Vorbeugen braucht sein Gelenk rund 87 % seines größten Drehmoments, nach 8,4 Sekunden. Das Programm sagt auch, was es nicht weiß: Beim Drehmoment ist nur ein Anteil von 0,586 beurteilt, denn für die Beine gibt es kein Urteil.</p>
+<p class="lesen">In Worten: ausführbar, alle sechs Prüfungen bestanden. Am knappsten ist der Rumpf: Beim Vorbeugen braucht sein Gelenk rund 87 % seines größten Drehmoments, nach 8,4 Sekunden. Das Programm sagt auch, was es nicht weiß: Beim Drehmoment ist nur ein Anteil von 0,586 beurteilt, denn für die Beine gibt es kein Urteil. Beim Gleichgewicht sind es 0,953, ein kleiner Teil bleibt ohne Urteil.</p>
 </div></section>
 <section class="abschnitt tief"><div class="wrap">
 <h2>Zweiter Lauf: 10 kg je Hand, gescheitert</h2>
@@ -84,22 +84,23 @@
     {"key": "slowdown_factor", "value": null,
      "reason": "Auch dreifach verlangsamt werden Tempo
        oder Drehmoment nicht eingehalten.", <span class="aus">…</span>}]}],
- "state": {"names": ["tuer"], "valid_after_step": 1}}</pre></div></div>
+ "state": {"names": ["tuer"], "valid_after_step": 1,
+  "resume_id": "4d8b85906840149b"}}</pre></div></div>
 <p class="lesen">In Worten: so nicht ausführbar. Das rechte Handgelenk bräuchte mehr als das Zweieinhalbfache seines größten Drehmoments. Langsamer arbeiten hilft auch nicht. Die geladene Bewegung bleibt gültig, der Chatbot kann mit weniger Gewicht weitermachen.</p>
 <p class="klein ruhig prosa"><span class="pill simuliert">Simuliert</span> Beide Läufe haben wir am 02.01.2027 mit dem Rechenprogramm ausgeführt, am Modell und nicht am Roboter. Die Ausgabe ist gekürzt und neu umbrochen, „…“ steht für Weggelassenes. Die Werte sind unverändert. Die Gewichte sind von uns angenommen. Bewegung: CarDA, Ausschnitt, CC BY 4.0.</p>
 </div></section>
 <section class="abschnitt"><div class="wrap zwei">
-<div><h2>Vier Befehle genügen</h2><p class="ruhig">Der Chatbot muss keine Bildschirmfotos deuten und keine Knöpfe suchen.</p></div>
+<div><h2>Vier Befehle genügen für dieses Beispiel</h2><p class="ruhig">Der Chatbot muss keine Bildschirmfotos deuten und keine Knöpfe suchen.</p></div>
 <dl class="zeilen">
 <div><dt><code>catalog</code></dt><dd>Zeigt, welche Schritte, Bewegungen, Roboter und Messwerte es gibt.</dd></div>
 <div><dt><code>run_recipe</code></dt><dd>Führt die Schritte der Reihe nach aus und meldet nach jedem die Messwerte.</dd></div>
 <div><dt><code>get_kpis</code></dt><dd>Holt einzelne Messwerte eines fertigen Ergebnisses.</dd></div>
-<div><dt><code>export</code></dt><dd>Gibt Ergebnis, Roboterbewegung, Skelett oder das Rezept selbst als JSON oder CSV aus.</dd></div>
+<div><dt><code>export</code></dt><dd>Gibt das Ergebnis als PDF oder JSON aus, die Roboterbewegung als CSV, das Skelett und das Rezept selbst als JSON.</dd></div>
 </dl>
 </div></section>
 <section class="abschnitt tief"><div class="wrap zwei um">
 <div class="prosa"><h2>Warum das für Planer zählt</h2><p>Ein Chatbot kann sich irren. Er kann die falsche Bewegung wählen oder ein falsches Gewicht eintragen. Das sehen Sie im Rezept, denn dort stehen Bewegung, Roboter und Gewicht.</p><p>Das Urteil kann er nicht erfinden, solange Sie die Antwort des Programms daneben legen. Jeder Wert trägt seine Grenze und seine Belegstufe. Was nicht beurteilt ist, steht als nicht beurteilt da.</p><p>Das Rezept lässt sich sichern. So kann eine Kollegin denselben Lauf wiederholen.</p></div>
-<div><h3>Stand am 02.01.2027</h3><ul class="strich" style="margin-top:12px"><li><span class="pill simuliert">Läuft als eigenes Programm</span><br>Bewegung laden und prüfen. Daher stammen die beiden Läufe.</li><li><span class="pill entwurf">Im Bau</span><br>Einbau in die App, vorgesehen für die Verkaufsfassung 1.0. Dazu Zuschneiden, Vergleichen und die Suche nach dem größten möglichen Gewicht.</li><li><span class="pill offen">Noch nicht bewiesen</span><br>Der Weg, auf dem ein Chatbot die Fassung aus dem App Store bedient.</li></ul></div>
+<div><h3>Stand am 02.01.2027</h3><ul class="strich" style="margin-top:12px"><li><span class="pill simuliert">Läuft als eigenes Programm</span><br>Bewegung laden und prüfen. Daher stammen die beiden Läufe.</li><li><span class="pill entwurf">Gebaut und getestet, noch nicht veröffentlicht</span><br>Einbau in die App, vorgesehen für Version 1.1 und nicht für 1.0. Dazu Zuschneiden, Vergleichen und die Suche nach dem größten möglichen Gewicht.</li><li><span class="pill offen">Noch nicht bewiesen</span><br>Der Weg, auf dem ein Chatbot die Fassung aus dem App Store bedient.</li></ul></div>
 </div></section>
 <section class="abschnitt"><div class="wrap"><div class="prosa"><h2>Was den Mac verlässt, entscheiden Sie</h2><p>Der Rechenkern arbeitet auf Ihrem Mac. Der Chatbot ist ein eigenes Programm. Nutzen Sie einen Dienst im Internet, dann bekommt dieser Dienst Ihre Frage, das Rezept und die Antworten zu sehen. Klären Sie das vorher mit Ihrer IT.</p></div></div></section>
 </main>

@@ -22,7 +22,7 @@
 <header class="kopf"><div class="wrap"><a class="marke" href="index_en.html">CAPVERTIO</a><details id="menue" open><summary>Menu</summary><nav aria-label="CAPVERTIO"><ul><li><a href="index_en.html">Start</a></li><li><a href="ablauf_en.html">Process</a></li><li><a href="pruefungen_en.html">Checks</a></li><li><a href="bibliothek_en.html">Library</a></li><li><a href="arbeitsplatz_en.html">Workplace</a></li><li><a href="aufnahme_en.html">Recording</a></li><li><a href="rezepte_en.html" aria-current=page>Recipes</a></li><li><a href="oem_en.html">For OEMs</a></li><li><a href="grenzen_en.html">Limits</a></li><li><a href="fahrplan_en.html">Roadmap</a></li></ul></nav></details><a class="sprache" href="rezepte.html" hreflang="de" lang="de">Deutsch</a></div></header>
 <script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
 <main id="inhalt">
-<div class="auf"><img src="bilder/rezepte.webp" width="1600" height="900" alt="Desk with a closed laptop and notebooks, a vehicle hall behind it" fetchpriority="high"><div class="wrap"><h1>The chatbot writes. The program measures.</h1><p class="vor">A recipe is a short list of named steps. It replaces the clicks. The numbers always come from the calculation core, never from the chatbot. This part is being built.</p></div><p class="ki">Image: AI-generated with Adobe Firefly</p></div>
+<div class="auf"><img src="bilder/rezepte.webp" width="1600" height="900" alt="Desk with a closed laptop and notebooks, a vehicle hall behind it" fetchpriority="high"><div class="wrap"><h1>The chatbot writes. The program measures.</h1><p class="vor">A recipe is a short list of named steps. It replaces the clicks. The numbers always come from the calculation core, never from the chatbot. This part is built and tested, but not yet released.</p></div><p class="ki">Image: AI-generated with Adobe Firefly</p></div>
 <style>
 .lauf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--linie-stark);border-radius:4px;margin-top:34px;background:var(--tief)}
 .lauf>div{padding:20px;min-width:0}.lauf>div+div{border-left:1px solid var(--linie)}.lauf h3{margin-bottom:12px}.lauf pre{border:0;padding:0;background:none;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13.5px}
@@ -53,7 +53,7 @@
      "where": {"joint": "waist_pitch_joint",
                "t_s": 8.4}, <span class="aus">…</span>}, <span class="aus">…</span>]}],
  "state": {"names": ["door", "door_g1"]}}</pre></div></div>
-<p class="lesen">In words: feasible, all six checks passed. The tightest is the torso: leaning forward, its joint needs about 87% of its maximum torque, after 8.4 seconds. The program also says what it does not know: for torque, only a share of 0.586 is judged, because there is no verdict for the legs.</p>
+<p class="lesen">In words: feasible, all six checks passed. The tightest is the torso: leaning forward, its joint needs about 87% of its maximum torque, after 8.4 seconds. The program also says what it does not know: for torque, only a share of 0.586 is judged, because there is no verdict for the legs. For balance it is 0.953, a small part remains without a verdict.</p>
 </div></section>
 <section class="abschnitt tief"><div class="wrap">
 <h2>Second run: 10 kg per hand, failed</h2>
@@ -84,22 +84,23 @@
     {"key": "slowdown_factor", "value": null,
      "reason": "Speed or torque fail even at three
        times the duration.", <span class="aus">…</span>}]}],
- "state": {"names": ["door"], "valid_after_step": 1}}</pre></div></div>
+ "state": {"names": ["door"], "valid_after_step": 1,
+  "resume_id": "d37e84cf9b456bd7"}}</pre></div></div>
 <p class="lesen">In words: not feasible as is. The right wrist would need more than two and a half times its maximum torque. Working more slowly does not help either. The loaded motion stays valid, so the chatbot can carry on with less weight.</p>
 <p class="klein ruhig prosa"><span class="pill simuliert">Simulated</span> We ran both on 2 January 2027 with the calculation program, on the model and not on the robot. The output is shortened and the line breaks are new, “…” marks what was left out. The values are unchanged. The weights are our assumptions. “13-tuer-dichtung” is the program’s identifier for the work step “Car door: fitting the seal”. Motion: CarDA, excerpt, CC BY 4.0.</p>
 </div></section>
 <section class="abschnitt"><div class="wrap zwei">
-<div><h2>Four commands are enough</h2><p class="ruhig">The chatbot does not have to interpret screenshots or look for buttons.</p></div>
+<div><h2>Four commands are enough for this example</h2><p class="ruhig">The chatbot does not have to interpret screenshots or look for buttons.</p></div>
 <dl class="zeilen">
 <div><dt><code>catalog</code></dt><dd>Shows which steps, motions, robots and measured values exist.</dd></div>
 <div><dt><code>run_recipe</code></dt><dd>Runs the steps in order and reports the measured values after each one.</dd></div>
 <div><dt><code>get_kpis</code></dt><dd>Fetches individual measured values of a finished result.</dd></div>
-<div><dt><code>export</code></dt><dd>Outputs the result, robot motion, skeleton or the recipe itself as JSON or CSV.</dd></div>
+<div><dt><code>export</code></dt><dd>Outputs the result as PDF or JSON, the robot motion as CSV, the skeleton and the recipe itself as JSON.</dd></div>
 </dl>
 </div></section>
 <section class="abschnitt tief"><div class="wrap zwei um">
 <div class="prosa"><h2>Why this matters to planners</h2><p>A chatbot can make mistakes. It can choose the wrong motion or enter a wrong weight. You see that in the recipe, because it lists motion, robot and weight.</p><p>It cannot make up the verdict as long as you put the program’s answer next to it. Every value carries its limit and its evidence level. What is not judged is shown as not judged.</p><p>The recipe can be saved. That way a colleague can repeat the same run.</p></div>
-<div><h3>Status on 2 January 2027</h3><ul class="strich" style="margin-top:12px"><li><span class="pill simuliert">Runs as a separate program</span><br>Loading and checking a motion. This is where the two runs come from.</li><li><span class="pill entwurf">Being built</span><br>Integration into the app, intended for release version 1.0. Also trimming, comparing and the search for the greatest possible weight.</li><li><span class="pill offen">Not yet proven</span><br>The way in which a chatbot operates the version from the App Store.</li></ul></div>
+<div><h3>Status on 2 January 2027</h3><ul class="strich" style="margin-top:12px"><li><span class="pill simuliert">Runs as a separate program</span><br>Loading and checking a motion. This is where the two runs come from.</li><li><span class="pill entwurf">Built and tested, not yet released</span><br>Integration into the app, intended for version 1.1 and not for 1.0. Also trimming, comparing and the search for the greatest possible weight.</li><li><span class="pill offen">Not yet proven</span><br>The way in which a chatbot operates the version from the App Store.</li></ul></div>
 </div></section>
 <section class="abschnitt"><div class="wrap"><div class="prosa"><h2>You decide what leaves the Mac</h2><p>The calculation core works on your Mac. The chatbot is a separate program. If you use a service on the internet, that service gets to see your question, the recipe and the answers. Clarify this with your IT beforehand.</p></div></div></section>
 </main>
