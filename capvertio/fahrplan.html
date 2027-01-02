@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fahrplan: von der Testfassung bis zur Physik | CAPVERTIO</title>
+<meta name="description" content="Fünf Schritte von der Testfassung bis zur Physik. Zu jedem steht, was neu ist und wann er fertig ist. Dazu suchen wir Planer und einen Partner.">
+<link rel="canonical" href="https://www.adrian-structure.com/capvertio/fahrplan.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Fahrplan: von der Testfassung bis zur Physik | CAPVERTIO"><meta property="og:description" content="Fünf Schritte von der Testfassung bis zur Physik. Zu jedem steht, was neu ist und wann er fertig ist. Dazu suchen wir Planer und einen Partner.">
+<meta property="og:url" content="https://www.adrian-structure.com/capvertio/fahrplan.html"><meta property="og:image" content="https://www.adrian-structure.com/capvertio/bilder/teilen.jpg">
+<meta name="theme-color" content="#080d12">
+<link rel="icon" href="bilder/zeichen.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="springen" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue"><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html">Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html" aria-current=page>Fahrplan</a></li></ul></nav></details></div></header>
+<main id="inhalt">
+<div class="auf"><img src="bilder/fahrplan.webp" width="1600" height="900" alt="Lange Reihe von Rohkarossen in einer Halle, Licht fällt durch hohe Fenster" fetchpriority="high"><div class="wrap"><h1>Fertig ist, was die Probe besteht</h1><p class="vor">Der Fahrplan nennt keine Termine. Zu jeder Version steht, was sie können muss, bevor wir sie fertig nennen.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
+<style>
+.stand{display:inline-flex;align-items:center;gap:7px;font-size:.88rem;font-weight:600;color:var(--tinte)}
+.weg{list-style:none;margin:48px 0 0;padding:0}
+.weg>li{position:relative;padding:0 0 64px 52px}
+.weg>li::before{content:"";position:absolute;left:10px;top:12px;bottom:-12px;border-left:2px dashed var(--linie-stark)}
+.weg>li.da::before{border-left:2px solid var(--akzent)}
+.weg>li:last-child{padding-bottom:0}.weg>li:last-child::before{display:none}
+.weg>li::after{content:"";position:absolute;left:0;top:6px;width:22px;height:22px;border:2px solid var(--akzent);background:var(--grund)}
+.weg>li.da::after{background:var(--akzent)}
+.weg>li.bau::after{background:linear-gradient(0deg,var(--akzent) 50%,var(--grund) 50%)}
+.weg>li.plan::after{border-color:var(--linie-stark)}
+.weg .teil{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:14px clamp(24px,4vw,60px)}
+.weg h3{font-size:clamp(1.3rem,1.1rem + .8vw,1.75rem);line-height:1.2;margin-bottom:8px}
+.weg h3 .zahl{font-weight:400;color:var(--akzent);margin-right:.35em}
+.weg h4{margin:0 0 6px;font:600 .95rem/1.5 var(--text);color:var(--tinte-2)}
+.weg .probe{border-left:1px solid var(--linie-stark);padding-left:20px}
+@media(max-width:900px){.weg .teil{grid-template-columns:minmax(0,1fr)}.weg>li{padding-left:42px}}
+</style>
+<section class="abschnitt"><div class="wrap">
+<h2>Fünf Schritte, jeder mit seiner Probe</h2>
+<div class="prosa"><p>Besteht eine Funktion ihre Probe nicht, rückt sie in die nächste Version. Die anderen warten nicht auf sie.</p></div>
+<ol class="weg">
+<li class="da"><div class="teil"><div><h3><span class="zahl">1.0</span>Testfassung</h3><span class="stand">In der Testfassung</span></div>
+<div><h4>Was sie kann</h4><p>Der ganze Weg vom Menschen zum Urteil: Bewegung öffnen, auf den Unitree G1 übertragen, sechs Prüfungen rechnen, Bericht sichern. 14 Arbeitsschritte liegen bei.</p></div>
+<div class="probe"><h4>Fertig, wenn</h4><p>Tester die App über TestFlight laden können. Seit dem 2. Januar 2027 liegt sie dort bereit.</p></div></div></li>
+<li class="bau"><div class="teil"><div><h3><span class="zahl">1.0</span>Verkaufsfassung</h3><span class="stand">Im Bau</span></div>
+<div><h4>Was dazukommt</h4><p>Fehler sind behoben, Texte und Ausgabedateien klarer. Mit Rezepten soll auch ein Chatbot einen Arbeitsschritt laden, ändern und prüfen können. Die Zahlen rechnet immer das Programm.</p><p>Der Preis ist noch nicht festgelegt. Unser Ziel sind <span class="zahl">2.000 €</span> einmalig.</p></div>
+<div class="probe"><h4>Fertig, wenn</h4><p>kein Absturz und kein falsches Urteil mehr bekannt ist, alle Tests bestehen und ein fremder Chatbot eine Station mit denselben Zahlen prüft wie der Rechenkern.</p></div></div></li>
+<li class="plan"><div class="teil"><div><h3><span class="zahl">1.1</span>Arbeitsplatz</h3><span class="stand">Geplant</span></div>
+<div><h4>Was dazukommt</h4><p>Ein Hallenplan in 3D und Bewegungsdaten aus Forschungslaboren. Die App soll außerdem melden, wenn sich eine Bewegung nur durch den Blickwinkel der Kamera verändert.</p></div>
+<div class="probe"><h4>Fertig, wenn</h4><p>ein Planer seine Station nachstellt und für jeden Schritt ein Urteil bekommt.</p></div></div></li>
+<li class="plan"><div class="teil"><div><h3><span class="zahl">1.2</span>Eigene Aufnahme</h3><span class="stand">Geplant</span></div>
+<div><h4>Was dazukommt</h4><p>Die App soll Aufnahmen mehrerer iPhones gemeinsam auswerten. Außerdem sollen Sie die Modelldatei Ihres eigenen Roboters laden können.</p></div>
+<div class="probe"><h4>Fertig, wenn</h4><p>eine eigene Aufnahme ganz durchgelaufen ist und wir ihre Genauigkeit gemessen haben.</p></div></div></li>
+<li class="plan"><div class="teil"><div><h3><span class="zahl">2.0</span>Physik</h3><span class="stand">Geplant</span></div>
+<div><h4>Was dazukommt</h4><p>Gleichgewicht in Bewegung, Kontakt mit dem Boden, Greifkraft und ein Urteil auch für weitere Roboter.</p></div>
+<div class="probe"><h4>Fertig, wenn</h4><p>wir die Rechnung mit einem echten Roboter verglichen haben. Dafür fehlt uns noch ein Partner.</p></div></div></li>
+</ol>
+</div></section>
+<section class="abschnitt tief" id="kontakt"><div class="wrap zwei">
+<div><h2>Bringen Sie einen Arbeitsschritt mit</h2><p class="ruhig">Der Fahrplan braucht Menschen, die ihn an echter Arbeit messen.</p></div>
+<div>
+<dl class="zeilen">
+<div><dt>Sie planen Arbeit</dt><dd><p>Wir suchen Arbeitsplaner, die einen eigenen Arbeitsschritt durchrechnen wollen. Beschreiben Sie ihn in zwei Sätzen: Was tut der Mensch, und was hält er dabei in der Hand?</p><a class="knopf" href="mailto:roberto.adrian@adrian-structure.com?subject=CAPVERTIO%3A%20Mein%20Arbeitsschritt">Arbeitsschritt vorschlagen</a></dd></div>
+<div><dt>Sie haben einen Roboter</dt><dd><p>Wir suchen einen Partner mit einem echten humanoiden Roboter. Zusammen vergleichen wir, was die App rechnet und was das Gerät tut.</p><a class="knopf zweit" href="mailto:roberto.adrian@adrian-structure.com?subject=CAPVERTIO%3A%20Vergleich%20am%20echten%20Roboter">Vergleich anbieten</a></dd></div>
+</dl>
+<p class="klein ruhig" style="margin-top:22px">Die Knöpfe öffnen Ihr E-Mail-Programm. Oder Sie schreiben direkt an <span style="overflow-wrap:anywhere">roberto.adrian@adrian-structure.com</span>. Bitte schicken Sie keine Videos, auf denen Personen zu erkennen sind.</p>
+</div>
+</div></section>
+</main>
+<div class="weiter"><div class="wrap"><a href="./">Start<span>Zurück zum Anfang</span></a></div></div>
+<footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro ist in Entwicklung. Alle Aussagen über Roboter sind am Modell simuliert und keine Freigabe für einen echten Roboter. CAPVERTIO ist kein Produkt von Unitree, Booster Robotics oder Xsens. Die Namen beschreiben nur Robotermodelle und Dateiformat.</p><nav aria-label="Rechtliches"><a href="../">Adrian-Structure</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../ki-kennzeichnung.html">KI-Kennzeichnung</a><a href="quellen.html">Quellen und Lizenzen</a></nav></div></footer>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
+</body>
+</html>

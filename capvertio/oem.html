@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Für OEMs: Antworten für Planung, IT und Einkauf | CAPVERTIO</title>
+<meta name="description" content="Was Planung, IT, Datenschutz, Betriebsrat und Einkauf eines Autoherstellers vor CAPVERTIO Pro wissen wollen. Mit klarem Stand je Antwort.">
+<link rel="canonical" href="https://www.adrian-structure.com/capvertio/oem.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Für OEMs: Antworten für Planung, IT und Einkauf | CAPVERTIO"><meta property="og:description" content="Was Planung, IT, Datenschutz, Betriebsrat und Einkauf eines Autoherstellers vor CAPVERTIO Pro wissen wollen. Mit klarem Stand je Antwort.">
+<meta property="og:url" content="https://www.adrian-structure.com/capvertio/oem.html"><meta property="og:image" content="https://www.adrian-structure.com/capvertio/bilder/teilen.jpg">
+<meta name="theme-color" content="#080d12">
+<link rel="icon" href="bilder/zeichen.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="springen" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue"><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html" aria-current=page>Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<main id="inhalt">
+<div class="auf"><img src="bilder/oem.webp" width="1600" height="900" alt="Leerer Besprechungstisch mit einer Mappe, hinter der Glaswand stehen Rohkarossen" fetchpriority="high"><div class="wrap"><h1>Fünf Abteilungen fragen, bevor Sie starten</h1><p class="vor">CAPVERTIO Pro soll Arbeitsschritte vorsortieren, bevor Sie einen Versuch am Gerät bezahlen. Hier stehen die Antworten, auch die unbequemen.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
+<style>
+.stand{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;font-weight:600;white-space:nowrap;color:var(--tinte)}
+.stand::before{content:"";width:10px;height:10px;border:2px solid var(--akzent);flex:none}
+.stand.da::before{background:var(--akzent)}
+.stand.bau::before{background:linear-gradient(90deg,var(--akzent) 50%,transparent 50%)}
+.stand.fehlt::before{border-color:var(--tinte-2);border-style:dashed}
+.wahl{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 26px}
+.wahl button{min-height:44px;padding:8px 16px;background:transparent;color:var(--tinte);border:1px solid var(--linie-stark);border-radius:2px;font:600 .95rem var(--text);cursor:pointer}
+.wahl button:hover{border-color:var(--tinte)}
+.wahl button[aria-pressed=true]{background:var(--akzent-weich);border-color:var(--akzent);color:var(--akzent)}
+.fragen th.abt{padding:44px 0 12px;font:700 1.3rem/1.3 var(--display);border-bottom-color:var(--linie-stark)}
+.fragen .f{width:29%}.fragen .s{width:170px;padding-right:0}
+.fragen td{color:#c9d5dc}
+@media(max-width:760px){.fragen thead{position:absolute;left:-9999px}.fragen,.fragen tbody,.fragen tr,.fragen th,.fragen td{display:block;width:auto!important}.fragen tbody[hidden]{display:none}.fragen tr{padding:16px 0;border-bottom:1px solid var(--linie)}.fragen th,.fragen td{border:0;padding:0 0 8px}.fragen tr:has(.abt){border-bottom-color:var(--linie-stark);padding:34px 0 0}.fragen th.abt{padding:0 0 10px}}
+</style>
+<section class="abschnitt"><div class="wrap">
+<h2>Was Ihre Abteilungen wissen wollen</h2>
+<div class="prosa"><p>Jede Antwort trägt ihren Stand. Die Testfassung 1.0 läuft heute. An der Verkaufsfassung bauen wir. Was es nicht gibt, steht auch so da.</p></div>
+<div class="wahl" id="wahl" role="group" aria-label="Fragen nach Abteilung zeigen" hidden>
+<button type="button" data-a="" aria-pressed="true">Alle</button><button type="button" data-a="planung" aria-pressed="false">Planung</button><button type="button" data-a="it" aria-pressed="false">IT</button><button type="button" data-a="datenschutz" aria-pressed="false">Datenschutz</button><button type="button" data-a="betriebsrat" aria-pressed="false">Betriebsrat</button><button type="button" data-a="einkauf" aria-pressed="false">Einkauf</button>
+</div>
+<table class="fragen" id="fragen">
+<thead><tr><th scope="col" class="f">Frage</th><th scope="col">Antwort</th><th scope="col" class="s">Stand</th></tr></thead>
+<tbody id="planung"><tr><th class="abt" colspan="3" scope="rowgroup">Planung</th></tr>
+<tr><th scope="row" class="f">Welche Frage beantwortet die App?</th><td>Kann ein humanoider Roboter diesen Arbeitsschritt ausführen, und woran scheitert er? Sechs Prüfungen rechnen das am Modell des Unitree G1 mit 29 Gelenken durch.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Womit füttern wir sie?</th><td>Mit einer BVH-Datei aus Xsens MVN oder einem Video: eine Person, feste Kamera, höchstens 2 Minuten. 14 Arbeitsschritte liegen zum Ausprobieren bei.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Was bekommen wir heraus?</th><td>Den Bericht als PDF, die Roboterbewegung als CSV und das Ergebnis als JSON.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Können wir unsere Station nachstellen?</th><td>Noch nicht. Der Hallenplan in 3D ist für Version 1.1 geplant.</td><td class="s"><span class="stand">Geplant</span></td></tr>
+<tr><th scope="row" class="f">Geht auch ein anderer Roboter?</th><td>Der Booster T1 zeigt die Haltung, bekommt aber kein Urteil. Ein eigenes Robotermodell zu laden ist für Version 1.2 geplant. Urteile für weitere Roboter sind für 2.0 vorgesehen.</td><td class="s"><span class="stand">Geplant</span></td></tr></tbody>
+<tbody id="it"><tr><th class="abt" colspan="3" scope="rowgroup">IT</th></tr>
+<tr><th scope="row" class="f">Worauf läuft sie?</th><td>Auf einem Mac mit macOS 14 oder neuer. Eine Fassung für Windows gibt es nicht.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Braucht sie das Netz?</th><td>Nein. Die App läuft in der App Sandbox von macOS, und dort ist ihr der Netzzugriff nicht erlaubt. Ein Konto gibt es nicht.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Wo liegen unsere Daten?</th><td>Eigene Arbeitsschritte liegen im geschützten Ordner der App auf diesem Mac. Die App verschlüsselt sie nicht zusätzlich. Was die Datensicherung mitnimmt, legt Ihre IT fest.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Können mehrere Plätze eine Bibliothek teilen?</th><td>Nein. Die App gleicht nichts mit anderen Macs ab. Eine eigene Verwaltung für mehrere Plätze hat sie nicht.</td><td class="s"><span class="stand fehlt">Gibt es noch nicht</span></td></tr>
+<tr><th scope="row" class="f">Wie kommen Updates?</th><td>Über den App Store. Feste Termine und eine Mindestdauer der Pflege sagen wir nicht zu. Nach einem Update kann dieselbe Bewegung ein anderes Ergebnis liefern. Vergleichen Sie Berichte deshalb nur bei gleicher Version.</td><td class="s"><span class="stand bau">Im Bau</span></td></tr></tbody>
+<tbody id="datenschutz"><tr><th class="abt" colspan="3" scope="rowgroup">Datenschutz</th></tr>
+<tr><th scope="row" class="f">Verlassen Aufnahmen den Rechner?</th><td>Die App sendet nichts. Alles wird auf dem Mac gerechnet. Weitergeben können nur Sie selbst, etwa mit einem gesicherten Bericht.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Was bleibt von einem Video?</th><td>Bilder aus dem Video speichert die App nicht. Nehmen Sie die Bewegung in die Bibliothek auf, bleiben Körperpunkte, Anfangs- und Endzeit, Ihr Titel und der Dateiname.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Erkennt sie Personen?</th><td>Sie erkennt keine Gesichter und stellt keine Identität fest. PDF und JSON können aber den Dateinamen enthalten. Nehmen Sie Personennamen vorher heraus.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Gibt es Analyse- oder Werbedienste?</th><td>Nein, auch keine Absturzdienste von Drittanbietern.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr></tbody>
+<tbody id="betriebsrat"><tr><th class="abt" colspan="3" scope="rowgroup">Betriebsrat</th></tr>
+<tr><th scope="row" class="f">Wird hier ein Mensch beurteilt?</th><td>Das Urteil gilt dem Robotermodell: ausführbar, nur langsamer ausführbar oder so nicht ausführbar. Die App vergibt keine Note für die Person. Die Aufnahme zeigt trotzdem einen Menschen bei der Arbeit. Regeln Sie deshalb vorher, wofür sie verwendet wird.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
+<tr><th scope="row" class="f">Was klären wir vor der ersten Aufnahme?</th><td>Holen Sie die Einwilligung der gefilmten Person ein. Beachten Sie den Beschäftigtendatenschutz, in der Regel zusammen mit Betriebsrat und Datenschutzbeauftragten. Zweck und Weitergabe bestimmt Ihr Betrieb.</td><td class="s">Ihre Aufgabe</td></tr>
+<tr><th scope="row" class="f">Geht es ohne eigene Aufnahmen?</th><td>Ja. Die 14 mitgelieferten Arbeitsschritte stammen aus öffentlichen Forschungsdaten. Damit lernen Sie die App kennen, ohne jemanden zu filmen.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr></tbody>
+<tbody id="einkauf"><tr><th class="abt" colspan="3" scope="rowgroup">Einkauf</th></tr>
+<tr><th scope="row" class="f">Was kostet sie?</th><td>Unser Ziel sind <span class="zahl">2.000 €</span> einmalig. Der Preis ist noch nicht festgelegt.</td><td class="s"><span class="stand bau">Im Bau</span></td></tr>
+<tr><th scope="row" class="f">Können wir heute kaufen?</th><td>Nein. Es gibt eine Testfassung. Die Verkaufsfassung soll über den App Store kommen.</td><td class="s"><span class="stand bau">Im Bau</span></td></tr>
+<tr><th scope="row" class="f">Welche Lizenz gilt?</th><td>Vorgesehen ist die Standard-Lizenzvereinbarung von Apple. Sie begrenzt Gewährleistung und Haftung. Lassen Sie sie vor dem Kauf von Ihrer Rechtsabteilung lesen. Wie Ihre Firma Apps für mehrere Arbeitsplätze bezieht, klären Sie mit Ihrer IT.</td><td class="s"><span class="stand bau">Im Bau</span></td></tr>
+<tr><th scope="row" class="f">Wer hilft bei Fehlern?</th><td>Sie schreiben an <a href="mailto:roberto.adrian@adrian-structure.com" style="overflow-wrap:anywhere">roberto.adrian@adrian-structure.com</a>. Eine feste Antwortzeit gibt es noch nicht.</td><td class="s"><span class="stand fehlt">Gibt es noch nicht</span></td></tr>
+<tr><th scope="row" class="f">Ersetzt der Bericht einen Sicherheitsnachweis?</th><td>Nein. Er ist eine Rechnung am Modell. Versuche am Gerät und eine Risikobeurteilung bleiben nötig.</td><td class="s"><a href="grenzen.html">Alle Grenzen</a></td></tr></tbody>
+</table>
+</div></section>
+<section class="abschnitt tief"><div class="wrap zwei">
+<div><h2>Beispiel: erst rechnen, dann den Versuch bezahlen</h2><p class="ruhig">Eine Planerin hat mehrere Arbeitsschritte an einer Tür auf der Liste. Sie will wissen, welche davon einen Versuch am Gerät wert sind. Sie prüft jeden Schritt einzeln und sortiert nach dem Urteil.</p></div>
+<dl class="zeilen">
+<div><dt>Ausführbar</dt><dd>Der Schritt kommt auf die Liste für den Versuch. Dort zeigt sich, was die App nicht prüft, zum Beispiel das Greifen.</dd></div>
+<div><dt>Nur langsamer ausführbar</dt><dd>Sie vergleicht die längere Zeit mit dem Takt und entscheidet, ob der Schritt noch passt.</dd></div>
+<div><dt>So nicht ausführbar</dt><dd>Sie liest ab, welche Prüfung scheitert und an welcher Stelle. Dann ändert sie Bewegung oder Gewicht und prüft neu, oder sie stellt den Schritt zurück.</dd></div>
+</dl>
+</div></section>
+<script>
+(()=>{const w=document.getElementById('wahl'),t=[...document.querySelectorAll('#fragen tbody')];w.hidden=false;
+w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));t.forEach(x=>x.hidden=!!b.dataset.a&&x.id!==b.dataset.a)})})()
+</script>
+</main>
+<div class="weiter"><div class="wrap"><a href="grenzen.html">Grenzen<span>Nächste Seite</span></a></div></div>
+<footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro ist in Entwicklung. Alle Aussagen über Roboter sind am Modell simuliert und keine Freigabe für einen echten Roboter. CAPVERTIO ist kein Produkt von Unitree, Booster Robotics oder Xsens. Die Namen beschreiben nur Robotermodelle und Dateiformat.</p><nav aria-label="Rechtliches"><a href="../">Adrian-Structure</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../ki-kennzeichnung.html">KI-Kennzeichnung</a><a href="quellen.html">Quellen und Lizenzen</a></nav></div></footer>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
+</body>
+</html>

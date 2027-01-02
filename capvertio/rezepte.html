@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezepte: ein Chatbot bedient das Programm | CAPVERTIO</title>
+<meta name="description" content="Ein Chatbot schreibt ein Rezept, das Programm rechnet und misst nach jedem Schritt selbst. Mit zwei echten Läufen: einer besteht, einer scheitert.">
+<link rel="canonical" href="https://www.adrian-structure.com/capvertio/rezepte.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Rezepte: ein Chatbot bedient das Programm | CAPVERTIO"><meta property="og:description" content="Ein Chatbot schreibt ein Rezept, das Programm rechnet und misst nach jedem Schritt selbst. Mit zwei echten Läufen: einer besteht, einer scheitert.">
+<meta property="og:url" content="https://www.adrian-structure.com/capvertio/rezepte.html"><meta property="og:image" content="https://www.adrian-structure.com/capvertio/bilder/teilen.jpg">
+<meta name="theme-color" content="#080d12">
+<link rel="icon" href="bilder/zeichen.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="springen" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue"><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html" aria-current=page>Rezepte</a></li><li><a href="oem.html">Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<main id="inhalt">
+<div class="auf"><img src="bilder/rezepte.webp" width="1600" height="900" alt="Schreibtisch mit zugeklapptem Laptop und Notizbüchern, dahinter eine Fahrzeughalle" fetchpriority="high"><div class="wrap"><h1>Der Chatbot schreibt. Das Programm misst.</h1><p class="vor">Ein Rezept ist eine kurze Liste benannter Schritte. Sie ersetzt die Klicks. Die Zahlen kommen immer aus dem Rechenkern, nie vom Chatbot. Dieser Teil ist im Bau.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
+<style>
+.lauf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--linie-stark);border-radius:4px;margin-top:34px;background:var(--tief)}
+.lauf>div{padding:20px;min-width:0}.lauf>div+div{border-left:1px solid var(--linie)}.lauf h3{margin-bottom:12px}.lauf pre{border:0;padding:0;background:none;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13.5px}
+.lauf mark{background:var(--akzent-weich);color:var(--akzent)}.lauf .rot{background:var(--offen-weich);color:var(--offen)}.lauf .aus{color:var(--tinte-2)}.lesen{max-width:66ch;margin-top:20px}
+@media(max-width:860px){.lauf{grid-template-columns:minmax(0,1fr)}.lauf>div+div{border-left:0;border-top:1px solid var(--linie)}}
+</style>
+<section class="abschnitt"><div class="wrap">
+<h2>Erster Lauf: 2 kg je Hand, bestanden</h2>
+<p class="prosa">Die Frage lautet: Kann der Unitree G1 eine Dichtung in eine Autotür einsetzen und dabei 2 kg in jeder Hand halten? Zuerst das Rezept, dann die Antwort des Programms.</p>
+<div class="lauf"><div><h3>Rezept</h3><pre>{"recipe": 1, "lang": "de", "steps": [
+  {"do": "load_motion", "as": "tuer",
+   "library": "13-tuer-dichtung"},
+  {"do": "check", "as": "tuer_g1",
+   "motion": "tuer", "robot": "g1",
+   <mark>"load_kg": 2</mark>}
+]}</pre></div><div><h3>Antwort, gekürzt</h3><pre>{"ok": true, "recipe_id": "285769fac45df6c7",
+ "steps": [
+  {"step": 1, "ok": true, "as": "tuer", "kpis": [
+    {"key": "duration", "value": 12.0002, "unit": "s",
+     "evidence": "measured"}, <span class="aus">…</span>]},
+  {"step": 2, "ok": true, "as": "tuer_g1", "kpis": [
+    {"key": "verdict", <mark>"value": "feasible"</mark>,
+     "status": "pass", "evidence": "simulated",
+     "passed": 6, "failed": 0, "not_judged": 0},
+    {"key": "torque_load", <mark>"value": 78.721</mark>, "unit": "%",
+     "limit": 100, "margin": 21.279, "status": "pass",
+     "judged_share": 0.57, "evidence": "simulated",
+     "where": {"joint": "left_wrist_pitch_joint",
+               "t_s": 4.33}}, <span class="aus">…</span>]}],
+ "state": {"names": ["tuer", "tuer_g1"]}}</pre></div></div>
+<p class="lesen">In Worten: ausführbar, alle sechs Prüfungen bestanden. Am knappsten ist das linke Handgelenk mit rund 79 % seines größten Drehmoments, nach 4,33 Sekunden. Das Programm sagt auch, was es nicht weiß: Beim Drehmoment ist nur ein Anteil von 0,57 beurteilt, denn für die Beine gibt es kein Urteil.</p>
+</div></section>
+<section class="abschnitt tief"><div class="wrap">
+<h2>Zweiter Lauf: 10 kg je Hand, gescheitert</h2>
+<p class="prosa">Dieselbe Bewegung mit mehr Gewicht. Die Zeile „require“ verlangt, dass das Urteil bestanden ist. Ist es das nicht, nimmt das Programm den Schritt zurück.</p>
+<div class="lauf"><div><h3>Rezept</h3><pre>{"recipe": 1, "lang": "de", "steps": [
+  {"do": "load_motion", "as": "tuer",
+   "library": "13-tuer-dichtung"},
+  {"do": "check", "as": "tuer_g1",
+   "motion": "tuer", "robot": "g1",
+   <mark>"load_kg": 10</mark>,
+   <mark>"require": ["verdict"]</mark>}
+]}</pre></div><div><h3>Antwort, gekürzt</h3><pre>{<span class="rot">"ok": false</span>, "recipe_id": "69fc37f5cbe9bbce",
+ "steps": [
+  {"step": 1, "ok": true, "as": "tuer", <span class="aus">…</span>},
+  {"step": 2, "ok": false, "as": "tuer_g1",
+   "error": {"code": "requirement_failed",
+    "message": "verdict ist fail, verlangt war pass.
+      Der Schritt wurde zurückgenommen.",
+    "field": "require"},
+   "kpis": [
+    {"key": "verdict", <span class="rot">"value": "not_feasible"</span>,
+     "status": "fail", "passed": 5, "failed": 1, <span class="aus">…</span>},
+    {"key": "torque_load", <span class="rot">"value": 261.6575</span>,
+     "unit": "%", "limit": 100, "margin": -161.6575,
+     "status": "fail",
+     "where": {"joint": "right_wrist_pitch_joint",
+               "t_s": 11.47}, <span class="aus">…</span>},
+    {"key": "slowdown_factor", "value": null,
+     "reason": "Auch dreifach verlangsamt werden Tempo
+       oder Drehmoment nicht eingehalten.", <span class="aus">…</span>}]}],
+ "state": {"names": ["tuer"], "valid_after_step": 1}}</pre></div></div>
+<p class="lesen">In Worten: so nicht ausführbar. Das rechte Handgelenk bräuchte mehr als das Zweieinhalbfache seines größten Drehmoments. Langsamer arbeiten hilft auch nicht. Die geladene Bewegung bleibt gültig, der Chatbot kann mit weniger Gewicht weitermachen.</p>
+<p class="klein ruhig prosa"><span class="pill simuliert">Simuliert</span> Beide Läufe haben wir am 02.01.2027 mit dem Rechenprogramm ausgeführt, am Modell und nicht am Roboter. Die Ausgabe ist gekürzt und neu umbrochen, „…“ steht für Weggelassenes. Die Werte sind unverändert. Die Gewichte sind von uns angenommen. Bewegung: CarDA, Ausschnitt, CC BY 4.0.</p>
+</div></section>
+<section class="abschnitt"><div class="wrap zwei">
+<div><h2>Vier Befehle genügen</h2><p class="ruhig">Der Chatbot muss keine Bildschirmfotos deuten und keine Knöpfe suchen.</p></div>
+<dl class="zeilen">
+<div><dt><code>catalog</code></dt><dd>Zeigt, welche Schritte, Bewegungen, Roboter und Messwerte es gibt.</dd></div>
+<div><dt><code>run_recipe</code></dt><dd>Führt die Schritte der Reihe nach aus und meldet nach jedem die Messwerte.</dd></div>
+<div><dt><code>get_kpis</code></dt><dd>Holt einzelne Messwerte eines fertigen Ergebnisses.</dd></div>
+<div><dt><code>export</code></dt><dd>Gibt Ergebnis, Roboterbewegung, Skelett oder das Rezept selbst als JSON oder CSV aus.</dd></div>
+</dl>
+</div></section>
+<section class="abschnitt tief"><div class="wrap zwei um">
+<div class="prosa"><h2>Warum das für Planer zählt</h2><p>Ein Chatbot kann sich irren. Er kann die falsche Bewegung wählen oder ein falsches Gewicht eintragen. Das sehen Sie im Rezept, denn dort stehen Bewegung, Roboter und Gewicht.</p><p>Das Urteil kann er nicht erfinden, solange Sie die Antwort des Programms daneben legen. Jeder Wert trägt seine Grenze und seine Belegstufe. Was nicht beurteilt ist, steht als nicht beurteilt da.</p><p>Das Rezept lässt sich sichern. So kann eine Kollegin denselben Lauf wiederholen.</p></div>
+<div><h3>Stand am 02.01.2027</h3><ul class="strich" style="margin-top:12px"><li><span class="pill simuliert">Läuft als eigenes Programm</span><br>Bewegung laden und prüfen. Daher stammen die beiden Läufe.</li><li><span class="pill entwurf">Im Bau</span><br>Einbau in die App, vorgesehen für die Verkaufsfassung 1.0. Dazu Zuschneiden, Vergleichen und die Suche nach dem größten möglichen Gewicht.</li><li><span class="pill offen">Noch nicht bewiesen</span><br>Der Weg, auf dem ein Chatbot die Fassung aus dem App Store bedient.</li></ul></div>
+</div></section>
+<section class="abschnitt"><div class="wrap"><div class="prosa"><h2>Was den Mac verlässt, entscheiden Sie</h2><p>Der Rechenkern arbeitet auf Ihrem Mac. Der Chatbot ist ein eigenes Programm. Nutzen Sie einen Dienst im Internet, dann bekommt dieser Dienst Ihre Frage, das Rezept und die Antworten zu sehen. Klären Sie das vorher mit Ihrer IT.</p></div></div></section>
+</main>
+<div class="weiter"><div class="wrap"><a href="oem.html">Für OEMs<span>Nächste Seite</span></a></div></div>
+<footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro ist in Entwicklung. Alle Aussagen über Roboter sind am Modell simuliert und keine Freigabe für einen echten Roboter. CAPVERTIO ist kein Produkt von Unitree, Booster Robotics oder Xsens. Die Namen beschreiben nur Robotermodelle und Dateiformat.</p><nav aria-label="Rechtliches"><a href="../">Adrian-Structure</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../ki-kennzeichnung.html">KI-Kennzeichnung</a><a href="quellen.html">Quellen und Lizenzen</a></nav></div></footer>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grenzen: gemessen, simuliert, nicht geprüft | CAPVERTIO</title>
+<meta name="description" content="Was wir bei CAPVERTIO Pro gemessen und simuliert haben und was nicht geprüft ist. Mit der Abweichung eines Videos im Maßstab.">
+<link rel="canonical" href="https://www.adrian-structure.com/capvertio/grenzen.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Grenzen: gemessen, simuliert, nicht geprüft | CAPVERTIO"><meta property="og:description" content="Was wir bei CAPVERTIO Pro gemessen und simuliert haben und was nicht geprüft ist. Mit der Abweichung eines Videos im Maßstab.">
+<meta property="og:url" content="https://www.adrian-structure.com/capvertio/grenzen.html"><meta property="og:image" content="https://www.adrian-structure.com/capvertio/bilder/teilen.jpg">
+<meta name="theme-color" content="#080d12">
+<link rel="icon" href="bilder/zeichen.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="springen" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue"><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html">Für OEMs</a></li><li><a href="grenzen.html" aria-current=page>Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<main id="inhalt">
+<div class="auf"><img src="bilder/grenzen.webp" width="1600" height="900" alt="Messuhr an einem Stativ, der Taster berührt ein Aluminiumteil" fetchpriority="high"><div class="wrap"><h1>Hier endet, was wir wissen</h1><p class="vor">Ein Urteil hilft Ihnen nur, wenn Sie seine Grenzen kennen. Darum trennen wir, was gemessen, was simuliert und was nicht geprüft ist.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
+<style>
+.blatt{position:relative;aspect-ratio:297/210;border:1px solid var(--linie-stark);background:var(--tief);display:flex;flex-direction:column;justify-content:center;gap:9%}
+.blatt p{margin:0;line-height:1.35}
+.balken{height:clamp(26px,5vw,52px);background:var(--gemessen);margin-top:8px}
+.masz p{position:relative;z-index:1;width:fit-content;background:var(--tief);margin-left:clamp(8px,2vw,18px);padding:0 8px 0 2px}
+.masz b{font:400 clamp(1.25rem,1rem + 1.6vw,2.2rem)/1 var(--mono);margin-right:.4em}
+.lineal{display:block;width:100%;height:auto;margin-top:-1px}
+.lineal line{stroke:var(--linie-stark);vector-effect:non-scaling-stroke}
+.ziffern{position:relative;height:1.5em;font:.8rem/1.5 var(--mono);color:var(--tinte-2)}
+.ziffern span{position:absolute;transform:translateX(-50%)}.ziffern span:first-child{transform:none}
+.marke-x{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--akzent)}
+.regler{margin-top:26px;max-width:720px}.regler label{display:block;font-weight:600;margin-bottom:6px}.regler input{height:44px}
+.beleg{width:100%}.beleg td{color:#c9d5dc}.beleg .k{width:30%}.beleg .p{width:150px}
+@media(max-width:760px){.beleg caption{display:block}.beleg thead{position:absolute;left:-9999px}.beleg,.beleg tbody,.beleg tr,.beleg th,.beleg td{display:block;width:auto!important}.beleg tr{padding:18px 0;border-bottom:1px solid var(--linie)}.beleg th,.beleg td{border:0;padding:0 0 8px}}
+</style>
+<section class="abschnitt"><div class="wrap">
+<h2>So weit liegt ein einzelnes Video daneben</h2>
+<div class="prosa"><p>Wir haben drei Aufnahmen mit einem Messanzug verglichen. Das Feld unten hat die Form eines A4-Blatts im Querformat. Die Balken stehen dazu im richtigen Maßstab.</p></div>
+<figure style="margin-top:34px;max-width:980px">
+<div class="blatt" role="img" aria-label="Auf einem 29,7 Zentimeter breiten A4-Blatt reicht der Balken für den ganzen Körper 14 Zentimeter weit, der Balken für die Hände 23 Zentimeter.">
+<div class="masz"><p><b>14 cm</b>Körper, im Mittel</p><div class="balken" style="width:47.14%"></div></div>
+<div class="masz"><p><b>23 cm</b>Hände, im Mittel</p><div class="balken" style="width:77.44%"></div></div>
+<div class="marke-x" id="strich" hidden></div>
+</div>
+<svg class="lineal" viewBox="0 0 297 9" aria-hidden="true" id="lineal"><path d="M0 0V9M50 0V9M100 0V9M150 0V9M200 0V9M250 0V9M10 0V5M20 0V5M30 0V5M40 0V5M60 0V5M70 0V5M80 0V5M90 0V5M110 0V5M120 0V5M130 0V5M140 0V5M160 0V5M170 0V5M180 0V5M190 0V5M210 0V5M220 0V5M230 0V5M240 0V5M260 0V5M270 0V5M280 0V5M290 0V5" fill="none" stroke="#95a5b1" vector-effect="non-scaling-stroke"/></svg>
+<div class="ziffern" aria-hidden="true"><span style="left:0">0</span><span style="left:16.84%">5</span><span style="left:33.67%">10</span><span style="left:50.5%">15</span><span style="left:67.34%">20</span><span style="left:84.18%">25 cm</span></div>
+<figcaption><span class="pill gemessen">gemessen</span> Gerundete Mittelwerte aus drei Aufnahmen. Verglichen ist nur die Körperhaltung: Standort und Blickrichtung sind angeglichen, der Zeitversatz ist passend gewählt. Ohne diesen Ausgleich kann die Abweichung größer sein.</figcaption>
+</figure>
+<div class="regler" id="regler" hidden><label for="soll">Wie genau muss die Hand an Ihrem Arbeitsplatz treffen? <output for="soll" id="wert" class="zahl">2 cm</output></label><input type="range" id="soll" min="1" max="29" step="1" value="2"><p id="sagt" aria-live="polite"></p></div>
+<p class="satz" style="margin-top:40px">Ein einzelnes Video reicht für eine erste Einschätzung, nicht für die Auslegung eines Arbeitsplatzes.</p>
+</div></section>
+<section class="abschnitt tief"><div class="wrap">
+<h2>Was belegt ist und was nicht</h2>
+<table class="beleg"><caption>Testfassung 1.0. Alle Urteile gelten nur für das Modell des Unitree G1.</caption>
+<thead><tr><th scope="col" class="k">Worum es geht</th><th scope="col" class="p">Beleg</th><th scope="col">Was das für Sie heißt</th></tr></thead><tbody>
+<tr><th scope="row">Bewegungen der 14 Arbeitsschritte</th><td><span class="pill gemessen">gemessen</span></td><td>Echte Menschen haben sie in Messanzügen ausgeführt. Die Daten stammen aus öffentlicher Forschung.</td></tr>
+<tr><th scope="row">Abweichung eines einzelnen Videos</th><td><span class="pill gemessen">gemessen</span></td><td>Drei Aufnahmen sind eine kleine Stichprobe. Ihr Video kann besser oder schlechter liegen.</td></tr>
+<tr><th scope="row">Die sechs Prüfungen</th><td><span class="pill simuliert">simuliert</span></td><td>Nachbildung, Gelenkgrenzen, Tempo, Drehmoment in Armen und Rumpf, Gleichgewicht im Stand und Selbstberührung sind am Modell gerechnet. Mit einem echten Roboter haben wir sie noch nicht verglichen.</td></tr>
+<tr><th scope="row">„x von 20 Aufnahmen ausführbar“</th><td><span class="pill simuliert">simuliert</span></td><td>Die Zahl steht bei 12 von 14 Arbeitsschritten. Sie zählt Ergebnisse am Modell, keine Erfolge am Gerät.</td></tr>
+<tr><th scope="row">Kameraplan für 2 bis 8 iPhones</th><td><span class="pill simuliert">simuliert</span></td><td>Die erwartete Abweichung ist gerechnet. Mehrere Videos wertet die App noch nicht gemeinsam aus.</td></tr>
+<tr><th scope="row">Greifen</th><td><span class="pill offen">nicht geprüft</span></td><td>Die App weiß nicht, ob die Hand das Teil fassen und halten kann.</td></tr>
+<tr><th scope="row">Kräfte in den Beinen</th><td><span class="pill offen">nicht geprüft</span></td><td>Das Drehmoment rechnet sie nur für Arme und Rumpf. Eine Hocke kann an den Beinen scheitern, ohne dass die App es meldet.</td></tr>
+<tr><th scope="row">Gleichgewicht beim Gehen</th><td><span class="pill offen">nicht geprüft</span></td><td>Bei viel Bewegung steht „nicht beurteilt“. Das heißt weder bestanden noch gescheitert.</td></tr>
+<tr><th scope="row">Umgebung</th><td><span class="pill offen">nicht geprüft</span></td><td>Werkstück, Regal, Fahrzeug und Menschen daneben kennt die App nicht. Sie meldet nur, wenn der Roboter sich selbst berührt.</td></tr>
+<tr><th scope="row">Andere Roboter</th><td><span class="pill offen">nicht geprüft</span></td><td>Der Booster T1 zeigt die Haltung. Ein Urteil bekommt er nicht.</td></tr>
+</tbody></table>
+</div></section>
+<section class="abschnitt"><div class="wrap zwei">
+<div><h2>Vor dem Einsatz kommt der echte Versuch</h2><p class="ruhig">Die App steuert keinen Roboter und gibt keinen frei. Auch ein Urteil „ausführbar“ ist nur ein Ergebnis am Modell.</p></div>
+<dl class="zeilen">
+<div><dt>Versuch am Gerät</dt><dd>Der echte Roboter führt den Schritt mit dem echten Teil am echten Platz aus. Erst dort sehen Sie, ob Griff, Stand und Umgebung passen.</dd></div>
+<div><dt>Risikobeurteilung</dt><dd>Fachleute beurteilen die Gefahren für die Menschen am Arbeitsplatz. Der Bericht aus der App ist kein Sicherheitsnachweis und ersetzt diese Arbeit nicht.</dd></div>
+</dl>
+</div></section>
+<script>
+(()=>{const g=i=>document.getElementById(i),r=g('soll'),f=()=>{const v=+r.value;g('wert').textContent=v+' cm';r.setAttribute('aria-valuetext',v+' Zentimeter');g('strich').style.left=v/29.7*100+'%';
+g('sagt').textContent=v<23?'Dafür ist ein einzelnes Video zu ungenau. Die Hände lagen im Mittel rund 23 cm daneben. Nehmen Sie einen Messanzug.':'Das liegt am Mittelwert oder darüber. Einzelne Bilder können trotzdem weiter abweichen.'};
+g('regler').hidden=g('strich').hidden=false;r.addEventListener('input',f);f()})()
+</script>
+</main>
+<div class="weiter"><div class="wrap"><a href="fahrplan.html">Fahrplan<span>Nächste Seite</span></a></div></div>
+<footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro ist in Entwicklung. Alle Aussagen über Roboter sind am Modell simuliert und keine Freigabe für einen echten Roboter. CAPVERTIO ist kein Produkt von Unitree, Booster Robotics oder Xsens. Die Namen beschreiben nur Robotermodelle und Dateiformat.</p><nav aria-label="Rechtliches"><a href="../">Adrian-Structure</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../ki-kennzeichnung.html">KI-Kennzeichnung</a><a href="quellen.html">Quellen und Lizenzen</a></nav></div></footer>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
+</body>
+</html>
