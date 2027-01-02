@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPVERTIO Pro – Support</title>
+<style>
+ul{margin:.4rem 0}
+:root{--bg:#F4F7FB;--card:#fff;--text:#1B2330;--soft:#525C6E;--teal:#0F766E;--violet:#6257A0;--line:#DCE7F3}
+@media (prefers-color-scheme:dark){:root{--bg:#05070D;--card:#0E1622;--text:#E6EAF2;--soft:#A3ADBE;--teal:#5EEAD4;--violet:#B3AAE8;--line:#18263A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+header{border-bottom:3px solid var(--teal);margin-bottom:1.5rem;padding-bottom:.5rem}
+h1{margin:.2rem 0;color:var(--teal);font-size:1.8rem}
+h2{color:var(--violet);margin-top:2rem;font-size:1.25rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.2rem 1rem;margin:1rem 0}
+a{color:var(--teal)}
+nav a{margin-right:1rem}
+footer{color:var(--soft);font-size:.9rem;margin-top:2rem}
+.ph{background:#fff3b0;color:#222;padding:0 .25em;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<header><strong>CAPVERTIO Pro</strong></header>
+<h1>CAPVERTIO Pro – Support</h1>
+<p>CAPVERTIO Pro shows whether the humanoid robot Unitree G1 could reproduce a human work motion. Everything is computed on a model, on your Mac.</p>
+<section><h2>Contact</h2>
+<p>Questions, problems, wishes: please email <a href="mailto:roberto.adrian@adrian-structure.com">roberto.adrian@adrian-structure.com</a>. It helps to include the app version, your macOS version and the exact wording of the message. Please do not send videos in which people can be recognised.</p>
+<p>Provider: Adrian-Structure. Name and address are in the <a href="/impressum.html">legal notice</a>.</p></section>
+<section><h2>Three steps to a result</h2>
+<p><b>1. Get a motion.</b> Choose “Library” on the left and a work step. Or drop your own file into the window and trim it to exactly one work step.</p>
+<p><b>2. Check.</b> Click “Check on the robot”. The app transfers the motion to the model of the Unitree G1 and runs six checks: reproduction, joint limits, speed, torque, balance while standing and self-contact. If the person carries a workpiece, enter the weight per hand and check again.</p>
+<p><b>3. Hand over.</b> Save the report as PDF, the robot motion as CSV or the result as JSON.</p></section>
+<section><h2>The views</h2>
+<ul>
+<li><b>Start:</b> one motion and its verdict at a glance.</li>
+<li><b>Human and robot:</b> the human next to the Unitree G1 and the Booster T1, with angle curves for every joint.</li>
+<li><b>Mirror:</b> your video on the left, the robot model on the right. Balance and forces are not calculated here; use “Check” for that.</li>
+<li><b>Group:</b> one motion on six robot models at once.</li>
+<li><b>Cameras:</b> a planning aid for several iPhones around one person, with a setup plan as PDF. All values are calculated, not measured. The app itself does not record anything and analyses only a single video, not several at once.</li>
+<li><b>Library:</b> 14 included work steps and your own.</li>
+<li><b>Check:</b> the verdict, the six checks and the export.</li>
+<li><b>Help:</b> short chapters to try out, a glossary and the guide.</li>
+</ul></section>
+<section><h2>Frequently asked questions</h2>
+<p><b>Do I need a robot?</b> No. Everything is computed on a model.</p>
+<p><b>Is a passed result a clearance?</b> No. It is a simulation. Trials on the device and a risk assessment are required before any use. Among other things, gripping, leg torques, balance while walking and contact with the surroundings are not checked.</p>
+<p><b>Do the checks also apply to the Booster T1?</b> No. The T1 only shows the pose. The six checks exist only for the Unitree G1.</p>
+<p><b>What does “not judged” mean?</b> The app deliberately gives no verdict there, for example on balance when the person walks a lot. “Not judged” means neither passed nor failed.</p>
+<p><b>Which files can I open?</b> BVH files with the joint names of Xsens MVN, videos (MOV, MP4) of up to two minutes, recordings and skeleton files from take3D. BVH and skeleton files may be at most 200 MB in size. A take3D recording arrives as a ZIP file; unpack it first and open the folder ending in .take3d. So far only the first device is used.</p>
+<p><b>How accurate is a video?</b> In three comparisons with a motion suit, a single video was on average about 14 cm off, the hands about 23 cm. Only the posture was compared: position and facing direction are aligned, and the time offset is fitted. Without this alignment the error can be larger. That is enough for a first impression, not for designing a workplace.</p>
+<p><b>The video is not recognised.</b> Exactly one person should be visible, fully in the picture including the feet, with a fixed camera, good light and a level floor. The person must be detected in at least half of the frames.</p>
+<p><b>Where are my own work steps stored?</b> Only on your Mac, in the app’s library. Use “Move to Trash” to remove them.</p>
+<p><b>Does the app send anything?</b> No. It works without the internet. More under <a href="datenschutz_en.html">Privacy</a>.</p>
+<p><b>How do I change the language?</b> Choose Deutsch or English in the “Language” menu. The system menus follow at the next launch.</p>
+<p><b>Which keys can I use?</b> Command and 1 to 8 switch views. Command and O opens a motion, Command and S saves the report. The space bar plays and pauses, the left and right arrow keys go one frame back or forward.</p>
+<p><b>Is the app related to Unitree, Booster Robotics or Xsens?</b> No. The names only describe the robot models and the file format.</p>
+<p><b>Which Mac?</b> macOS 14 or later.</p></section>
+<section><h2>For purchasing and IT</h2>
+<p><b>Data.</b> The app does not connect to the network and needs no account. It stores your own work steps only on this Mac, in the app’s protected folder. The app does not add its own encryption and does not sync them with other Macs. Your IT decides what your backup includes.</p>
+<p><b>Licence.</b> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard licence agreement</a> applies to the app. The licences of the robot models and motion data are in the app’s “Help” menu under “Sources and licences”.</p>
+<p><b>Liability.</b> The result is a computation on a model. It replaces neither trials on the device nor a risk assessment, and it is not proof of safety. Warranty and liability are governed by the licence agreement. Mandatory statutory rights remain unaffected.</p>
+<p><b>Support.</b> Please send questions and errors by email. No fixed response time is promised.</p>
+<p><b>Updates.</b> Updates come through the App Store. No fixed dates and no minimum maintenance period are promised. After an update, the same motion can give a different result. Compare reports only if the app version is the same, or check again. The “CAPVERTIO Pro” menu shows the version under “About CAPVERTIO Pro”.</p></section>
+<footer>Last updated: 2 January 2027 · <a href="/impressum.html">Legal notice</a> · <a href="datenschutz_en.html">Privacy</a> · <a href="support.html">Deutsch</a></footer>
+</main>
+</body>
+</html>

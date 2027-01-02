@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPVERTIO Pro – Hilfe</title>
+<style>
+ul{margin:.4rem 0}
+:root{--bg:#F4F7FB;--card:#fff;--text:#1B2330;--soft:#525C6E;--teal:#0F766E;--violet:#6257A0;--line:#DCE7F3}
+@media (prefers-color-scheme:dark){:root{--bg:#05070D;--card:#0E1622;--text:#E6EAF2;--soft:#A3ADBE;--teal:#5EEAD4;--violet:#B3AAE8;--line:#18263A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+header{border-bottom:3px solid var(--teal);margin-bottom:1.5rem;padding-bottom:.5rem}
+h1{margin:.2rem 0;color:var(--teal);font-size:1.8rem}
+h2{color:var(--violet);margin-top:2rem;font-size:1.25rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.2rem 1rem;margin:1rem 0}
+a{color:var(--teal)}
+nav a{margin-right:1rem}
+footer{color:var(--soft);font-size:.9rem;margin-top:2rem}
+.ph{background:#fff3b0;color:#222;padding:0 .25em;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<header><strong>CAPVERTIO Pro</strong></header>
+<h1>CAPVERTIO Pro – Hilfe</h1>
+<p>CAPVERTIO Pro zeigt, ob der humanoide Roboter Unitree G1 eine menschliche Arbeitsbewegung nachmachen könnte. Gerechnet wird am Modell, auf deinem Mac.</p>
+<section><h2>Kontakt</h2>
+<p>Fragen, Fehler, Wünsche: bitte per E-Mail an <a href="mailto:roberto.adrian@adrian-structure.com">roberto.adrian@adrian-structure.com</a>. Hilfreich sind die Version der App, deine macOS-Version und der Wortlaut der Meldung. Bitte schicke keine Videos, auf denen Personen zu erkennen sind.</p>
+<p>Anbieter: Adrian-Structure. Name und Anschrift stehen im <a href="/impressum.html">Impressum</a>.</p></section>
+<section><h2>In drei Schritten zum Ergebnis</h2>
+<p><b>1. Bewegung holen.</b> Wähle links „Bibliothek“ und einen Arbeitsschritt. Oder ziehe eine eigene Datei ins Fenster und schneide sie auf genau einen Arbeitsschritt zu.</p>
+<p><b>2. Prüfen.</b> Klicke auf „Auf dem Roboter prüfen“. Die App überträgt die Bewegung auf das Modell des Unitree G1 und rechnet sechs Prüfungen: Nachbildung, Gelenkgrenzen, Tempo, Drehmoment, Gleichgewicht im Stand und Selbstberührung. Trägt der Mensch ein Werkstück, gib das Gewicht je Hand ein und prüfe neu.</p>
+<p><b>3. Weitergeben.</b> Sichere den Bericht als PDF, die Roboterbewegung als CSV oder das Ergebnis als JSON.</p></section>
+<section><h2>Die Ansichten</h2>
+<ul>
+<li><b>Start:</b> eine Bewegung und ihr Urteil auf einen Blick.</li>
+<li><b>Mensch und Roboter:</b> der Mensch neben Unitree G1 und Booster T1, mit Winkelkurven für jedes Gelenk.</li>
+<li><b>Spiegel:</b> dein Video links, das Robotermodell rechts. Gleichgewicht und Kräfte sind hier nicht gerechnet; dafür gibt es „Prüfen“.</li>
+<li><b>Schar:</b> eine Bewegung auf sechs Robotermodellen zugleich.</li>
+<li><b>Kameras:</b> Planungshilfe für mehrere iPhones rund um einen Menschen, mit Aufbauplan als PDF. Alle Werte sind gerechnet, nicht gemessen. Die App nimmt selbst nichts auf und wertet nur ein einzelnes Video aus, nicht mehrere zugleich.</li>
+<li><b>Bibliothek:</b> 14 mitgelieferte Arbeitsschritte und deine eigenen.</li>
+<li><b>Prüfen:</b> das Urteil, die sechs Prüfungen und die Ausgabe.</li>
+<li><b>Hilfe:</b> kurze Kapitel zum Ausprobieren, Wörterbuch und Anleitung.</li>
+</ul></section>
+<section><h2>Häufige Fragen</h2>
+<p><b>Brauche ich einen Roboter?</b> Nein. Alles wird am Modell gerechnet.</p>
+<p><b>Ist ein bestandenes Ergebnis eine Freigabe?</b> Nein. Es ist eine Simulation. Vor einem Einsatz sind Versuche am Gerät und eine Risikobeurteilung nötig. Nicht geprüft werden unter anderem Greifen, Beinkräfte, Gleichgewicht beim Gehen und Berührung mit der Umgebung.</p>
+<p><b>Gelten die Prüfungen auch für den Booster T1?</b> Nein. Der T1 zeigt nur die Haltung. Die sechs Prüfungen gibt es nur für den Unitree G1.</p>
+<p><b>Was heißt „nicht beurteilt“?</b> Die App gibt dort absichtlich kein Urteil, zum Beispiel zum Gleichgewicht, wenn die Person viel geht. „Nicht beurteilt“ heißt weder bestanden noch nicht bestanden.</p>
+<p><b>Welche Dateien kann ich öffnen?</b> BVH-Dateien mit den Gelenknamen von Xsens MVN, Videos (MOV, MP4) bis zwei Minuten, Aufnahmen und Skelett-Dateien von take3D. BVH- und Skelett-Dateien dürfen höchstens 200 MB groß sein. Eine Aufnahme aus take3D kommt als ZIP-Datei; entpacke sie zuerst und öffne den Ordner mit der Endung .take3d. Ausgewertet wird bisher nur das erste Gerät.</p>
+<p><b>Wie genau ist ein Video?</b> In drei Vergleichen mit einem Messanzug lag ein einzelnes Video im Mittel rund 14 cm daneben, die Hände rund 23 cm. Verglichen wurde nur die Körperhaltung: Standort und Blickrichtung sind angeglichen, der Zeitversatz ist passend gewählt. Ohne diesen Ausgleich kann die Abweichung größer sein. Das reicht für eine erste Einschätzung, nicht für die Auslegung eines Arbeitsplatzes.</p>
+<p><b>Das Video wird nicht erkannt.</b> Es soll genau eine Person zu sehen sein, ganz im Bild mit Füßen, die Kamera steht fest, der Raum ist hell und der Boden eben. In mindestens der Hälfte der Bilder muss die Person erkannt sein.</p>
+<p><b>Wo liegen meine eigenen Arbeitsschritte?</b> Nur auf deinem Mac, in der Bibliothek der App. Mit „In den Papierkorb legen“ nimmst du sie wieder heraus.</p>
+<p><b>Sendet die App etwas?</b> Nein. Sie rechnet ohne Internet. Mehr dazu unter <a href="datenschutz.html">Datenschutz</a>.</p>
+<p><b>Wie stelle ich die Sprache um?</b> Im Menü „Sprache“ zwischen Deutsch und English. Die Menüs des Systems folgen beim nächsten Start.</p>
+<p><b>Welche Tasten gibt es?</b> Befehlstaste und 1 bis 8 wechseln die Ansicht. Befehlstaste und O öffnet eine Bewegung, Befehlstaste und S sichert den Bericht. Die Leertaste spielt ab und hält an, die Pfeiltasten links und rechts gehen ein Bild zurück oder vor.</p>
+<p><b>Gehört die App zu Unitree, Booster Robotics oder Xsens?</b> Nein. Die Namen beschreiben nur die Robotermodelle und das Dateiformat.</p>
+<p><b>Welcher Mac?</b> macOS 14 oder neuer.</p></section>
+<section><h2>Für Einkauf und IT</h2>
+<p><b>Daten.</b> Die App verbindet sich nicht mit dem Netz und braucht kein Konto. Eigene Arbeitsschritte speichert sie nur auf diesem Mac, im geschützten Ordner der App. Die App verschlüsselt sie nicht zusätzlich und gleicht sie nicht mit anderen Macs ab. Was eure Datensicherung davon mitnimmt, legt eure IT fest.</p>
+<p><b>Lizenz.</b> Für die App gilt die <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard-Lizenzvereinbarung von Apple</a>. Die Lizenzen der Robotermodelle und Bewegungsdaten stehen in der App im Menü „Hilfe“ unter „Quellen und Lizenzen“.</p>
+<p><b>Haftung.</b> Das Ergebnis ist eine Rechnung am Modell. Es ersetzt weder Versuche am Gerät noch eine Risikobeurteilung und ist kein Sicherheitsnachweis. Gewährleistung und Haftung regelt die Lizenzvereinbarung. Zwingende gesetzliche Rechte bleiben bestehen.</p>
+<p><b>Support.</b> Fragen und Fehler bitte per E-Mail. Eine feste Antwortzeit ist nicht zugesagt.</p>
+<p><b>Updates.</b> Updates kommen über den App Store. Feste Termine und eine Mindestdauer der Pflege sind nicht zugesagt. Nach einem Update kann dieselbe Bewegung ein anderes Ergebnis liefern. Vergleiche Berichte nur bei gleicher Version der App oder prüfe neu. Die Version zeigt das Menü „CAPVERTIO Pro“ unter „Über CAPVERTIO Pro“.</p></section>
+<footer>Stand: 02.01.2027 · <a href="/impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="support_en.html">English</a></footer>
+</main>
+</body>
+</html>
