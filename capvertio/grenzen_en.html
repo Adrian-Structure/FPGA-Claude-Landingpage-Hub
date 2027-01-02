@@ -40,16 +40,16 @@
 </style>
 <section class="abschnitt"><div class="wrap">
 <h2>This is how far off a single video is</h2>
-<div class="prosa"><p>We compared three recordings with a motion suit. The box below has the shape of an A4 sheet in landscape format. The bars are drawn to the correct scale.</p></div>
+<div class="prosa"><p>We compared six clips from two recordings with a motion suit. The box below has the shape of an A4 sheet in landscape format. The bars are drawn to the correct scale.</p></div>
 <figure style="margin-top:34px;max-width:980px">
-<div class="blatt" role="img" aria-label="On an A4 sheet 29.7 centimetres wide, the bar for the whole body is 14 centimetres long, the bar for the hands 23 centimetres.">
-<div class="masz"><p><b>14 cm</b>Body, on average</p><div class="balken" style="width:47.14%"></div></div>
-<div class="masz"><p><b>23 cm</b>Hands, on average</p><div class="balken" style="width:77.44%"></div></div>
+<div class="blatt" role="img" aria-label="On an A4 sheet 29.7 centimetres wide, the bar for the whole body is 21 centimetres long, the bar for the hands 28 centimetres.">
+<div class="masz"><p><b>21 cm</b>Body, on average</p><div class="balken" style="width:70.71%"></div></div>
+<div class="masz"><p><b>28 cm</b>Hands, on average</p><div class="balken" style="width:94.28%"></div></div>
 <div class="marke-x" id="strich" hidden></div>
 </div>
 <svg class="lineal" viewBox="0 0 297 9" aria-hidden="true" id="lineal"><path d="M0 0V9M50 0V9M100 0V9M150 0V9M200 0V9M250 0V9M10 0V5M20 0V5M30 0V5M40 0V5M60 0V5M70 0V5M80 0V5M90 0V5M110 0V5M120 0V5M130 0V5M140 0V5M160 0V5M170 0V5M180 0V5M190 0V5M210 0V5M220 0V5M230 0V5M240 0V5M260 0V5M270 0V5M280 0V5M290 0V5" fill="none" stroke="#95a5b1" vector-effect="non-scaling-stroke"/></svg>
 <div class="ziffern" aria-hidden="true"><span style="left:0">0</span><span style="left:16.84%">5</span><span style="left:33.67%">10</span><span style="left:50.5%">15</span><span style="left:67.34%">20</span><span style="left:84.18%">25 cm</span></div>
-<figcaption><span class="pill gemessen">measured</span> Rounded averages from three recordings. Only the posture was compared: position and facing direction are aligned, and the time offset is fitted. Without this alignment the error can be larger.</figcaption>
+<figcaption><span class="pill gemessen">measured</span> Rounded averages from six clips of two recordings. Only the posture was compared: position and facing direction are aligned, and the time offset is determined from the whole recording. Without this alignment the error can be larger.</figcaption>
 </figure>
 <div class="regler" id="regler" hidden><label for="soll">How accurately must the hand hit its target at your workplace? <output for="soll" id="wert" class="zahl">2 cm</output></label><input type="range" id="soll" min="1" max="29" step="1" value="2"><p id="sagt" aria-live="polite"></p></div>
 <p class="satz" style="margin-top:40px">A single video is enough for a first impression, not for designing a workplace.</p>
@@ -59,7 +59,7 @@
 <table class="beleg"><caption>Test version 1.0. All verdicts apply only to the model of the Unitree G1.</caption>
 <thead><tr><th scope="col" class="k">What it is about</th><th scope="col" class="p">Evidence</th><th scope="col">What this means for you</th></tr></thead><tbody>
 <tr><th scope="row">Motions of the 14 work steps</th><td><span class="pill gemessen">measured</span></td><td>Real people performed them in motion suits. The data comes from public research.</td></tr>
-<tr><th scope="row">Deviation of a single video</th><td><span class="pill gemessen">measured</span></td><td>Three recordings are a small sample. Your video may be better or worse.</td></tr>
+<tr><th scope="row">Deviation of a single video</th><td><span class="pill gemessen">measured</span></td><td>Six clips from two recordings are a small sample. Your video may be better or worse.</td></tr>
 <tr><th scope="row">The six checks</th><td><span class="pill simuliert">simulated</span></td><td>Reproduction, joint limits, speed, torque in arms and torso, balance while standing and self-contact are calculated on the model. We have not yet compared them with a real robot.</td></tr>
 <tr><th scope="row">“x of 20 recordings feasible”</th><td><span class="pill simuliert">simulated</span></td><td>This number is given for 12 of 14 work steps. It counts results on the model, not successes on the device.</td></tr>
 <tr><th scope="row">Camera plan for 2 to 8 iPhones</th><td><span class="pill simuliert">simulated</span></td><td>The expected deviation is calculated. The app does not yet analyse several videos together.</td></tr>
@@ -80,7 +80,7 @@
 </div></section>
 <script>
 (()=>{const g=i=>document.getElementById(i),r=g('soll'),f=()=>{const v=+r.value;g('wert').textContent=v+' cm';r.setAttribute('aria-valuetext',v+' centimetres');g('strich').style.left=v/29.7*100+'%';
-g('sagt').textContent=v<23?'A single video is not accurate enough for this. The hands were on average about 23 cm off. Use a motion suit.':'This is at or above the average. Single frames can still be further off.'};
+g('sagt').textContent=v<28?'A single video is not accurate enough for this. The hands were on average about 28 cm off. Use a motion suit.':'This is at or above the average. Single frames can still be further off.'};
 g('regler').hidden=g('strich').hidden=false;r.addEventListener('input',f);f()})()
 </script>
 </main>
