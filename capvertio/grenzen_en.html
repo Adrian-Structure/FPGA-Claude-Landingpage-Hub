@@ -42,9 +42,9 @@
 <h2>This is how far off a single video is</h2>
 <div class="prosa"><p>We compared six clips from two recordings with a motion suit. The box below has the shape of an A4 sheet in landscape format. The bars are drawn to the correct scale.</p></div>
 <figure style="margin-top:34px;max-width:980px">
-<div class="blatt" role="img" aria-label="On an A4 sheet 29.7 centimetres wide, the bar for the whole body is 21 centimetres long, the bar for the hands 28 centimetres.">
-<div class="masz"><p><b>21 cm</b>Body, on average</p><div class="balken" style="width:70.71%"></div></div>
-<div class="masz"><p><b>28 cm</b>Hands, on average</p><div class="balken" style="width:94.28%"></div></div>
+<div class="blatt" role="img" aria-label="On an A4 sheet 29.7 centimetres wide, the bar for the whole body is 19 centimetres long, the bar for the hands 26 centimetres.">
+<div class="masz"><p><b>19 cm</b>Body, on average</p><div class="balken" style="width:63.97%"></div></div>
+<div class="masz"><p><b>26 cm</b>Hands, on average</p><div class="balken" style="width:87.54%"></div></div>
 <div class="marke-x" id="strich" hidden></div>
 </div>
 <svg class="lineal" viewBox="0 0 297 9" aria-hidden="true" id="lineal"><path d="M0 0V9M50 0V9M100 0V9M150 0V9M200 0V9M250 0V9M10 0V5M20 0V5M30 0V5M40 0V5M60 0V5M70 0V5M80 0V5M90 0V5M110 0V5M120 0V5M130 0V5M140 0V5M160 0V5M170 0V5M180 0V5M190 0V5M210 0V5M220 0V5M230 0V5M240 0V5M260 0V5M270 0V5M280 0V5M290 0V5" fill="none" stroke="#95a5b1" vector-effect="non-scaling-stroke"/></svg>
@@ -61,12 +61,12 @@
 <tr><th scope="row">Motions of the 14 work steps</th><td><span class="pill gemessen">measured</span></td><td>Real people performed them in motion suits. The data comes from public research.</td></tr>
 <tr><th scope="row">Deviation of a single video</th><td><span class="pill gemessen">measured</span></td><td>Six clips from two recordings are a small sample. Your video may be better or worse.</td></tr>
 <tr><th scope="row">The six checks</th><td><span class="pill simuliert">simulated</span></td><td>Reproduction, joint limits, speed, torque in arms and torso, balance while standing and self-contact are calculated on the model. We have not yet compared them with a real robot.</td></tr>
-<tr><th scope="row">“x of 20 recordings feasible”</th><td><span class="pill simuliert">simulated</span></td><td>This number is given for 12 of 14 work steps. It counts results on the model, not successes on the device.</td></tr>
+<tr><th scope="row">“x of 20 recordings feasible”</th><td><span class="pill simuliert">simulated</span></td><td>This number is given for 12 of 14 work steps. It counts results on the model, not successes on the device. In 46 of the 193 feasible recordings, balance is not judged.</td></tr>
 <tr><th scope="row">Camera plan for 2 to 8 iPhones</th><td><span class="pill simuliert">simulated</span></td><td>The expected deviation is calculated. The app does not yet analyse several videos together.</td></tr>
 <tr><th scope="row">Gripping</th><td><span class="pill offen">not checked</span></td><td>The app does not know whether the hand can grasp and hold the part.</td></tr>
 <tr><th scope="row">Forces in the legs</th><td><span class="pill offen">not checked</span></td><td>It calculates torque only for arms and torso. A crouch can fail at the legs without the app reporting it.</td></tr>
-<tr><th scope="row">Flat feet and inertia</th><td><span class="pill offen">not checked</span></td><td>In a first physics simulation, the model fell while screwing in a crouch, although the app reports “feasible”: the feet are not flat there. We are working on it.</td></tr>
-<tr><th scope="row">Balance while walking</th><td><span class="pill offen">not checked</span></td><td>If there is a lot of movement, it says “not judged”. That means neither passed nor failed.</td></tr>
+<tr><th scope="row">Momentum and inertia</th><td><span class="pill offen">not checked</span></td><td>The app calculates balance without momentum. In a separate physics simulation, the model fell while fitting the door seal with 3 kg per hand, even at 1.25 times the duration. At twice the duration, it stayed upright. So a robot can tip over although the app reports balance as passed.</td></tr>
+<tr><th scope="row">Balance while walking</th><td><span class="pill offen">not checked</span></td><td>If there is a lot of movement, it says “not judged”. That means neither passed nor failed. The overall verdict is then “Not fully judged”, as long as no other check fails.</td></tr>
 <tr><th scope="row">Surroundings</th><td><span class="pill offen">not checked</span></td><td>The app does not know the workpiece, shelf, vehicle or people nearby. It only reports when the robot touches itself.</td></tr>
 <tr><th scope="row">Other robots</th><td><span class="pill offen">not checked</span></td><td>The Booster T1 shows the pose. It does not get a verdict.</td></tr>
 </tbody></table>
@@ -80,7 +80,7 @@
 </div></section>
 <script>
 (()=>{const g=i=>document.getElementById(i),r=g('soll'),f=()=>{const v=+r.value;g('wert').textContent=v+' cm';r.setAttribute('aria-valuetext',v+' centimetres');g('strich').style.left=v/29.7*100+'%';
-g('sagt').textContent=v<28?'A single video is not accurate enough for this. The hands were on average about 28 cm off. Use a motion suit.':'This is at or above the average. Single frames can still be further off.'};
+g('sagt').textContent=v<26?'A single video is not accurate enough for this. The hands were on average about 26 cm off. Use a motion suit.':'This is at or above the average. Single frames can still be further off.'};
 g('regler').hidden=g('strich').hidden=false;r.addEventListener('input',f);f()})()
 </script>
 </main>

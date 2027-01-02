@@ -42,9 +42,9 @@
 <h2>So weit liegt ein einzelnes Video daneben</h2>
 <div class="prosa"><p>Wir haben sechs Ausschnitte aus zwei Aufnahmen mit einem Messanzug verglichen. Das Feld unten hat die Form eines A4-Blatts im Querformat. Die Balken stehen dazu im richtigen Maßstab.</p></div>
 <figure style="margin-top:34px;max-width:980px">
-<div class="blatt" role="img" aria-label="Auf einem 29,7 Zentimeter breiten A4-Blatt reicht der Balken für den ganzen Körper 21 Zentimeter weit, der Balken für die Hände 28 Zentimeter.">
-<div class="masz"><p><b>21 cm</b>Körper, im Mittel</p><div class="balken" style="width:70.71%"></div></div>
-<div class="masz"><p><b>28 cm</b>Hände, im Mittel</p><div class="balken" style="width:94.28%"></div></div>
+<div class="blatt" role="img" aria-label="Auf einem 29,7 Zentimeter breiten A4-Blatt reicht der Balken für den ganzen Körper 19 Zentimeter weit, der Balken für die Hände 26 Zentimeter.">
+<div class="masz"><p><b>19 cm</b>Körper, im Mittel</p><div class="balken" style="width:63.97%"></div></div>
+<div class="masz"><p><b>26 cm</b>Hände, im Mittel</p><div class="balken" style="width:87.54%"></div></div>
 <div class="marke-x" id="strich" hidden></div>
 </div>
 <svg class="lineal" viewBox="0 0 297 9" aria-hidden="true" id="lineal"><path d="M0 0V9M50 0V9M100 0V9M150 0V9M200 0V9M250 0V9M10 0V5M20 0V5M30 0V5M40 0V5M60 0V5M70 0V5M80 0V5M90 0V5M110 0V5M120 0V5M130 0V5M140 0V5M160 0V5M170 0V5M180 0V5M190 0V5M210 0V5M220 0V5M230 0V5M240 0V5M260 0V5M270 0V5M280 0V5M290 0V5" fill="none" stroke="#95a5b1" vector-effect="non-scaling-stroke"/></svg>
@@ -61,12 +61,12 @@
 <tr><th scope="row">Bewegungen der 14 Arbeitsschritte</th><td><span class="pill gemessen">gemessen</span></td><td>Echte Menschen haben sie in Messanzügen ausgeführt. Die Daten stammen aus öffentlicher Forschung.</td></tr>
 <tr><th scope="row">Abweichung eines einzelnen Videos</th><td><span class="pill gemessen">gemessen</span></td><td>Sechs Ausschnitte aus zwei Aufnahmen sind eine kleine Stichprobe. Ihr Video kann besser oder schlechter liegen.</td></tr>
 <tr><th scope="row">Die sechs Prüfungen</th><td><span class="pill simuliert">simuliert</span></td><td>Nachbildung, Gelenkgrenzen, Tempo, Drehmoment in Armen und Rumpf, Gleichgewicht im Stand und Selbstberührung sind am Modell gerechnet. Mit einem echten Roboter haben wir sie noch nicht verglichen.</td></tr>
-<tr><th scope="row">„x von 20 Aufnahmen ausführbar“</th><td><span class="pill simuliert">simuliert</span></td><td>Die Zahl steht bei 12 von 14 Arbeitsschritten. Sie zählt Ergebnisse am Modell, keine Erfolge am Gerät.</td></tr>
+<tr><th scope="row">„x von 20 Aufnahmen ausführbar“</th><td><span class="pill simuliert">simuliert</span></td><td>Die Zahl steht bei 12 von 14 Arbeitsschritten. Sie zählt Ergebnisse am Modell, keine Erfolge am Gerät. Bei 46 der 193 ausführbaren Aufnahmen ist das Gleichgewicht nicht beurteilt.</td></tr>
 <tr><th scope="row">Kameraplan für 2 bis 8 iPhones</th><td><span class="pill simuliert">simuliert</span></td><td>Die erwartete Abweichung ist gerechnet. Mehrere Videos wertet die App noch nicht gemeinsam aus.</td></tr>
 <tr><th scope="row">Greifen</th><td><span class="pill offen">nicht geprüft</span></td><td>Die App weiß nicht, ob die Hand das Teil fassen und halten kann.</td></tr>
 <tr><th scope="row">Kräfte in den Beinen</th><td><span class="pill offen">nicht geprüft</span></td><td>Das Drehmoment rechnet sie nur für Arme und Rumpf. Eine Hocke kann an den Beinen scheitern, ohne dass die App es meldet.</td></tr>
-<tr><th scope="row">Flach stehende Füße und Trägheit</th><td><span class="pill offen">nicht geprüft</span></td><td>In einer ersten Physiksimulation fiel das Modell beim Schrauben in der Hocke, obwohl die App „ausführbar“ meldet: Die Füße stehen dort nicht flach. Wir arbeiten daran.</td></tr>
-<tr><th scope="row">Gleichgewicht beim Gehen</th><td><span class="pill offen">nicht geprüft</span></td><td>Bei viel Bewegung steht „nicht beurteilt“. Das heißt weder bestanden noch gescheitert.</td></tr>
+<tr><th scope="row">Schwung und Trägheit</th><td><span class="pill offen">nicht geprüft</span></td><td>Die App rechnet das Gleichgewicht ohne Schwung. In einer eigenen Physiksimulation fiel das Modell beim Einsetzen der Türdichtung mit 3 kg je Hand um, auch bei 1,25-facher Dauer. Bei doppelter Dauer blieb es stehen. Ein Roboter kann also kippen, obwohl die App das Gleichgewicht als bestanden meldet.</td></tr>
+<tr><th scope="row">Gleichgewicht beim Gehen</th><td><span class="pill offen">nicht geprüft</span></td><td>Bei viel Bewegung steht „nicht beurteilt“. Das heißt weder bestanden noch gescheitert. Das Gesamturteil lautet dann „Nicht vollständig beurteilt“, sofern keine andere Prüfung scheitert.</td></tr>
 <tr><th scope="row">Umgebung</th><td><span class="pill offen">nicht geprüft</span></td><td>Werkstück, Regal, Fahrzeug und Menschen daneben kennt die App nicht. Sie meldet nur, wenn der Roboter sich selbst berührt.</td></tr>
 <tr><th scope="row">Andere Roboter</th><td><span class="pill offen">nicht geprüft</span></td><td>Der Booster T1 zeigt die Haltung. Ein Urteil bekommt er nicht.</td></tr>
 </tbody></table>
@@ -80,7 +80,7 @@
 </div></section>
 <script>
 (()=>{const g=i=>document.getElementById(i),r=g('soll'),f=()=>{const v=+r.value;g('wert').textContent=v+' cm';r.setAttribute('aria-valuetext',v+' Zentimeter');g('strich').style.left=v/29.7*100+'%';
-g('sagt').textContent=v<28?'Dafür ist ein einzelnes Video zu ungenau. Die Hände lagen im Mittel rund 28 cm daneben. Nehmen Sie einen Messanzug.':'Das liegt am Mittelwert oder darüber. Einzelne Bilder können trotzdem weiter abweichen.'};
+g('sagt').textContent=v<26?'Dafür ist ein einzelnes Video zu ungenau. Die Hände lagen im Mittel rund 26 cm daneben. Nehmen Sie einen Messanzug.':'Das liegt am Mittelwert oder darüber. Einzelne Bilder können trotzdem weiter abweichen.'};
 g('regler').hidden=g('strich').hidden=false;r.addEventListener('input',f);f()})()
 </script>
 </main>

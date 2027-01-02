@@ -21,7 +21,7 @@ for(const j of g.gelenke){const o=G[j.k];if(!o||!G[j.p])continue;G[j.p].add(o);
  const u=new T.Quaternion().setFromEuler(new T.Euler(...j.u[1],'ZYX')),a=new T.Vector3(...(j.a||[0,0,1]));achsen.push({o,u,a,p:new T.Vector3(...j.u[0]),s:spalte[j.n]})}
 const robo=new T.Group();robo.add(G.pelvis);W.add(robo);
 const teile=[];robo.traverse(x=>x.isMesh&&teile.push(x));
-const schuld=G.right_wrist_pitch_link,schuldteile=schuld.children.filter(x=>x.isMesh);
+const schuld=G.torso_link,schuldteile=schuld.children.filter(x=>x.isMesh);
 // Mensch: 15 Punkte
 const P=b.gelenke,ix=n=>P.findIndex(x=>x.startsWith(n)),kn=[['left_upLeg','left_leg'],['left_leg','left_foot'],['left_foot','left_toes'],['right_upLeg','right_leg'],['right_leg','right_foot'],['right_foot','right_toes'],['left_upLeg','right_upLeg'],['left_arm','right_arm'],['left_arm','left_forearm'],['left_forearm','left_hand'],['right_arm','right_forearm'],['right_forearm','right_hand'],['left_upLeg','left_arm'],['right_upLeg','right_arm']].map(k=>k.map(ix)).filter(k=>k[0]>=0&&k[1]>=0);
 const mensch=new T.Group(),mm=new T.MeshStandardMaterial({color:0xbdfbd9,emissive:0x1f6b47,roughness:.5,transparent:true}),kug=P.map((n,i)=>{const s=new T.Mesh(new T.SphereGeometry(/head/.test(n)?.085:.028,20,14),mm);mensch.add(s);return s}),

@@ -46,14 +46,14 @@
   {"step": 2, "ok": true, "as": "tuer_g1", "kpis": [
     {"key": "verdict", <mark>"value": "feasible"</mark>,
      "status": "pass", "evidence": "simulated",
-     "passed": 6, "failed": 0, "not_judged": 0},
-    {"key": "torque_load", <mark>"value": 78.721</mark>, "unit": "%",
-     "limit": 100, "margin": 21.279, "status": "pass",
-     "judged_share": 0.57, "evidence": "simulated",
-     "where": {"joint": "left_wrist_pitch_joint",
-               "t_s": 4.33}}, <span class="aus">…</span>]}],
+     "passed": 6, "failed": 0, "not_judged": 0, <span class="aus">…</span>},
+    {"key": "torque_load", <mark>"value": 86.8404</mark>, "unit": "%",
+     "limit": 100, "margin": 13.1596, "status": "pass",
+     "judged_share": 0.586, "evidence": "simulated",
+     "where": {"joint": "waist_pitch_joint",
+               "t_s": 8.4}, <span class="aus">…</span>}, <span class="aus">…</span>]}],
  "state": {"names": ["tuer", "tuer_g1"]}}</pre></div></div>
-<p class="lesen">In Worten: ausführbar, alle sechs Prüfungen bestanden. Am knappsten ist das linke Handgelenk mit rund 79 % seines größten Drehmoments, nach 4,33 Sekunden. Das Programm sagt auch, was es nicht weiß: Beim Drehmoment ist nur ein Anteil von 0,57 beurteilt, denn für die Beine gibt es kein Urteil.</p>
+<p class="lesen">In Worten: ausführbar, alle sechs Prüfungen bestanden. Am knappsten ist der Rumpf: Beim Vorbeugen braucht sein Gelenk rund 87 % seines größten Drehmoments, nach 8,4 Sekunden. Das Programm sagt auch, was es nicht weiß: Beim Drehmoment ist nur ein Anteil von 0,586 beurteilt, denn für die Beine gibt es kein Urteil.</p>
 </div></section>
 <section class="abschnitt tief"><div class="wrap">
 <h2>Zweiter Lauf: 10 kg je Hand, gescheitert</h2>
@@ -76,8 +76,8 @@
    "kpis": [
     {"key": "verdict", <span class="rot">"value": "not_feasible"</span>,
      "status": "fail", "passed": 5, "failed": 1, <span class="aus">…</span>},
-    {"key": "torque_load", <span class="rot">"value": 261.6575</span>,
-     "unit": "%", "limit": 100, "margin": -161.6575,
+    {"key": "torque_load", <span class="rot">"value": 261.6533</span>,
+     "unit": "%", "limit": 100, "margin": -161.6533,
      "status": "fail",
      "where": {"joint": "right_wrist_pitch_joint",
                "t_s": 11.47}, <span class="aus">…</span>},
