@@ -37,6 +37,7 @@ p:last-child{margin-bottom:0}
 .auf .wrap{padding:clamp(72px,11vw,150px) 0 56px}
 .auf h1{max-width:15ch}
 .auf .vor{max-width:54ch;margin-top:22px;font-size:1.14rem;color:#c9d5dc}
+@media(max-width:1100px){.auf::after{background:linear-gradient(90deg,rgba(8,13,18,.94) 0,rgba(8,13,18,.82) 72%,rgba(8,13,18,.4) 100%),linear-gradient(0deg,rgba(8,13,18,.75) 0,transparent 42%)}}
 .ki{position:absolute;right:14px;bottom:10px;margin:0;font-size:.75rem;color:#c9d5dc;background:rgba(8,13,18,.78);padding:2px 8px}
 @media(max-width:760px){.auf{min-height:0}.auf>img{position:relative;inset:auto;height:auto;aspect-ratio:16/10;z-index:0}.auf::after{display:none}.auf .wrap{padding:30px 0 40px;order:2}.ki{position:static;order:3;justify-self:start;margin:0 0 14px 20px}}
 /* Abschnitte */

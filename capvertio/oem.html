@@ -16,10 +16,11 @@
 </head>
 <body>
 <a class="springen" href="#inhalt">Zum Inhalt springen</a>
-<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue"><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html" aria-current=page>Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue" open><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./">Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html" aria-current=page>Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
 <main id="inhalt">
 <div class="auf"><img src="bilder/oem.webp" width="1600" height="900" alt="Leerer Besprechungstisch mit einer Mappe, hinter der Glaswand stehen Rohkarossen" fetchpriority="high"><div class="wrap"><h1>Fünf Abteilungen fragen, bevor Sie starten</h1><p class="vor">CAPVERTIO Pro soll Arbeitsschritte vorsortieren, bevor Sie einen Versuch am Gerät bezahlen. Hier stehen die Antworten, auch die unbequemen.</p></div><p class="ki">Bild: KI-erzeugt mit Adobe Firefly</p></div>
-<style>
+<style>.wahl[hidden]{display:none}
 .stand{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;font-weight:600;white-space:nowrap;color:var(--tinte)}
 .stand::before{content:"";width:10px;height:10px;border:2px solid var(--akzent);flex:none}
 .stand.da::before{background:var(--akzent)}
@@ -40,7 +41,7 @@
 <div class="wahl" id="wahl" role="group" aria-label="Fragen nach Abteilung zeigen" hidden>
 <button type="button" data-a="" aria-pressed="true">Alle</button><button type="button" data-a="planung" aria-pressed="false">Planung</button><button type="button" data-a="it" aria-pressed="false">IT</button><button type="button" data-a="datenschutz" aria-pressed="false">Datenschutz</button><button type="button" data-a="betriebsrat" aria-pressed="false">Betriebsrat</button><button type="button" data-a="einkauf" aria-pressed="false">Einkauf</button>
 </div>
-<table class="fragen" id="fragen">
+<table class="fragen" id="fragen" aria-label="Fragen der Abteilungen">
 <thead><tr><th scope="col" class="f">Frage</th><th scope="col">Antwort</th><th scope="col" class="s">Stand</th></tr></thead>
 <tbody id="planung"><tr><th class="abt" colspan="3" scope="rowgroup">Planung</th></tr>
 <tr><th scope="row" class="f">Welche Frage beantwortet die App?</th><td>Kann ein humanoider Roboter diesen Arbeitsschritt ausführen, und woran scheitert er? Sechs Prüfungen rechnen das am Modell des Unitree G1 mit 29 Gelenken durch.</td><td class="s"><span class="stand da">In der Testfassung</span></td></tr>
@@ -86,6 +87,5 @@ w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;w
 </main>
 <div class="weiter"><div class="wrap"><a href="grenzen.html">Grenzen<span>Nächste Seite</span></a></div></div>
 <footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro ist in Entwicklung. Alle Aussagen über Roboter sind am Modell simuliert und keine Freigabe für einen echten Roboter. CAPVERTIO ist kein Produkt von Unitree, Booster Robotics oder Xsens. Die Namen beschreiben nur Robotermodelle und Dateiformat.</p><nav aria-label="Rechtliches"><a href="../">Adrian-Structure</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../ki-kennzeichnung.html">KI-Kennzeichnung</a><a href="quellen.html">Quellen und Lizenzen</a></nav></div></footer>
-<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
 </body>
 </html>

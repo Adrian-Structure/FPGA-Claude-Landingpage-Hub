@@ -39,13 +39,13 @@ function stelle(f,acht,e){
 // Ablauf: je Schritt ein Zustand, dazwischen folgt alles dem Rollen
 const Z=[ // mensch, menschX, roboX, robo, zerlegt, glut, azimut, höhe, abstand, blick z
  [1,0,.9,0,0,0,.35,.14,4.6,1.0],[1,.5,-.5,1,0,0,.2,.12,4.7,.95],[0,.9,0,1,0,0,-.45,.1,3.5,.74],[0,.9,0,1,1,1,-.95,.14,5,1.12],[0,.9,0,1,0,1,-.6,.1,3.4,.78]];
-const weich=x=>x*x*(3-2*x);let bild=0,alt=0,sicht=false,lauf=0,zuletzt=-1;
+const weich=x=>x*x*(3-2*x);let bild=0,alt=0,sicht=false,lauf=0,zuletzt=-1,steht=false;
 const gr=()=>{const r=L.getBoundingClientRect();R.setSize(r.width,r.height,false);K.aspect=r.width/r.height;schmal.matches?K.clearViewOffset():K.setViewOffset(r.width,r.height,-r.width*.2,0,r.width,r.height);K.updateProjectionMatrix();zuletzt=-1};
 function zeichne(jetzt){
  lauf=sicht?requestAnimationFrame(zeichne):0;const dt=Math.max(0,Math.min(.1,(jetzt-alt)/1000||0));alt=jetzt;
  const h=innerHeight,ob=schmal.matches?h*.8:h*.5;let p=0;
  schritte.forEach((s,i)=>{const r=s.getBoundingClientRect(),m=r.top+r.height/2;if(m<ob)p=i;if(i&&m>=ob){const vr=schritte[i-1].getBoundingClientRect(),vm=vr.top+vr.height/2;if(vm<ob)p=i-1+weich(Math.max(0,Math.min(1,((ob-vm)/(m-vm)-.3)/.5)))}});
- if(ruhig.matches)p=Math.round(p);else bild+=dt*b.fps*.7;
+ if(ruhig.matches)p=Math.round(p);else if(!steht)bild+=dt*b.fps*.7;
  const n=b.mensch.length-1,pp=ruhig.matches?8:(bild%(2*n)),f=Math.min(pp>n?2*n-pp:pp,n-.001);
  if(ruhig.matches&&p===zuletzt)return;zuletzt=p;
  const i=Math.min(Math.floor(p),Z.length-2),t=p-i,z=Z[i].map((a,k)=>a*(1-t)+Z[i+1][k]*t);
@@ -56,6 +56,7 @@ function zeichne(jetzt){
 }
 new ResizeObserver(gr).observe(L);gr();
 new IntersectionObserver(e=>{sicht=e[0].isIntersecting;if(sicht&&!lauf){alt=performance.now();lauf=requestAnimationFrame(zeichne)}}).observe(B);
+const A=document.getElementById('anhalten');if(!ruhig.matches){A.hidden=false;A.onclick=()=>{steht=!steht;A.setAttribute('aria-pressed',steht)}}
 B.classList.add('bereit');
 };
 const beob=new IntersectionObserver(e=>{if(e[0].isIntersecting){beob.disconnect();start().catch(f=>{B.classList.add('ohne');console.warn('3D-Szene nicht verfügbar:',f)})}},{rootMargin:'600px'});beob.observe(B);

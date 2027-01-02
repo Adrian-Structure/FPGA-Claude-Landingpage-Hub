@@ -13,10 +13,11 @@
 <link rel="icon" href="bilder/zeichen.png">
 <link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stil.css">
-</head>
+<noscript><style>.halt{display:none}.schritte{margin:0!important}.schritt{min-height:0!important;padding:48px 0;border-bottom:1px solid var(--linie)}</style></noscript></head>
 <body>
 <a class="springen" href="#inhalt">Zum Inhalt springen</a>
-<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue"><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./" aria-current=page>Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html">Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<header class="kopf"><div class="wrap"><a class="marke" href="./">CAPVERTIO</a><details id="menue" open><summary>Menü</summary><nav aria-label="CAPVERTIO"><ul><li><a href="./" aria-current=page>Start</a></li><li><a href="ablauf.html">Ablauf</a></li><li><a href="pruefungen.html">Prüfungen</a></li><li><a href="bibliothek.html">Bibliothek</a></li><li><a href="arbeitsplatz.html">Arbeitsplatz</a></li><li><a href="aufnahme.html">Aufnahme</a></li><li><a href="rezepte.html">Rezepte</a></li><li><a href="oem.html">Für OEMs</a></li><li><a href="grenzen.html">Grenzen</a></li><li><a href="fahrplan.html">Fahrplan</a></li></ul></nav></details></div></header>
+<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
 <main id="inhalt">
 <div class="auf"><img src="bilder/index.webp" width="1600" height="900" alt="Humanoider Roboter in einer dunklen Montagehalle vor einer Rohkarosse" fetchpriority="high"><div class="wrap"><h1>Kann der Roboter diesen Arbeitsschritt?</h1><p class="vor">CAPVERTIO Pro überträgt die Bewegung eines Menschen auf das Modell eines humanoiden Roboters. Sie sehen, ob sie geht, und wenn nicht, an welchem Gelenk sie scheitert. Für Planer in der Automobilindustrie, in Entwicklung.</p></div><p class="ki">Bild: KI-erzeugt mit OpenArt (GPT Image)</p></div>
 <style>
@@ -34,6 +35,8 @@
 .schritt dd{font-family:var(--mono);font-size:.9rem;text-align:right}
 .schlecht{color:var(--offen)}
 #marke{position:absolute;left:0;top:0;pointer-events:none;will-change:transform}
+#anhalten{position:absolute;right:14px;bottom:14px;background:var(--grund);min-height:44px;padding:6px 16px;font-size:.88rem}#anhalten[hidden]{display:none}#anhalten[aria-pressed=true]{border-color:var(--akzent)}
+.schritte{z-index:1}.halt{z-index:0}
 #marke[hidden]{display:none}
 #marke::before{content:"";position:absolute;left:0;bottom:0;height:64px;border-left:1px solid var(--offen)}
 #marke span{position:absolute;left:0;bottom:64px;padding:5px 10px;background:var(--offen-weich);border:1px solid var(--offen);color:#ffc9b6;font:.84rem/1.4 var(--mono);white-space:nowrap}
@@ -42,13 +45,14 @@
 .halt{height:50vh;height:50svh;background:var(--grund);border-bottom:1px solid var(--linie);z-index:2}
 .schritte{margin-top:0}.schritt{min-height:62vh;align-items:start;padding:30px 0 12vh}.schritt>div>*{max-width:none}
 #marke::before{height:30px}#marke span{bottom:30px;font-size:.76rem}}
+@media(max-width:900px) and (max-height:520px){.halt{height:34svh}}
 .dreizeit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--linie-stark)}
 .dreizeit>div{padding:26px 32px 8px 0}.dreizeit>div+div{padding-left:32px;border-left:1px solid var(--linie)}
 .dreizeit h3{margin:0 0 12px}.dreizeit ul{margin:0;padding:0;list-style:none}.dreizeit li{padding:9px 0}
 @media(max-width:800px){.dreizeit{grid-template-columns:1fr}.dreizeit>div,.dreizeit>div+div{padding:22px 0;border-left:0;border-bottom:1px solid var(--linie)}}
 </style>
 <section id="buehne" aria-label="Ein Arbeitsschritt, am Modell durchgerechnet">
-<div class="halt"><canvas aria-hidden="true"></canvas><p id="marke" hidden><span>rechtes Handgelenk 113 %</span></p></div>
+<div class="halt"><canvas aria-hidden="true"></canvas><p id="marke" hidden><span>rechtes Handgelenk 113 %</span></p><button type="button" id="anhalten" class="knopf zweit" aria-pressed="false" hidden>Bewegung anhalten</button></div>
 <div class="schritte"><noscript><p class="wrap">Die 3D-Ansicht braucht JavaScript. Der Text darunter enthält alle Ergebnisse.</p></noscript>
 <div class="schritt"><div class="wrap"><span class="pill gemessen">Gemessen</span><h2>Ein Mensch schraubt über Kopf.</h2><p>Das sind 3,7 Sekunden echte Arbeit, mit einem Messanzug aufgenommen. Übrig bleibt nur die Bewegung: 15 Punkte je Bild, kein Gesicht, kein Name.</p><p class="klein ruhig">Bewegung: AndyData-lab-onePerson, Ausschnitt, CC BY 4.0. <a href="quellen.html" style="pointer-events:auto">Quellen und Lizenzen</a></p></div></div>
 <div class="schritt"><div class="wrap"><span class="pill simuliert">Simuliert</span><h2>Das Robotermodell macht es nach.</h2><p>Die Software rechnet die Bewegung auf die Größe des Unitree G1 um und verteilt sie auf seine 29 Gelenke. Die Hände liegen im Modell 0,14 cm neben der Vorgabe. Erlaubt sind 5 cm.</p></div></div>
@@ -67,6 +71,5 @@
 </main>
 <div class="weiter"><div class="wrap"><a href="ablauf.html">Ablauf<span>Nächste Seite</span></a></div></div>
 <footer class="fuss"><div class="wrap"><p>CAPVERTIO Pro ist in Entwicklung. Alle Aussagen über Roboter sind am Modell simuliert und keine Freigabe für einen echten Roboter. CAPVERTIO ist kein Produkt von Unitree, Booster Robotics oder Xsens. Die Namen beschreiben nur Robotermodelle und Dateiformat.</p><nav aria-label="Rechtliches"><a href="../">Adrian-Structure</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="../ki-kennzeichnung.html">KI-Kennzeichnung</a><a href="quellen.html">Quellen und Lizenzen</a></nav></div></footer>
-<script>(()=>{const d=document.getElementById('menue'),m=matchMedia('(min-width:1181px)'),f=()=>d.open=m.matches;f();m.addEventListener('change',f)})()</script>
 </body>
 </html>
